@@ -1,0 +1,34 @@
+# macOS and Xcode local state
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.xcarchive
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Swift and Python build products
+.build/
+.swiftpm/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+Config/Local.xcconfig
+
+# Intermediate outputs; published catalogs and source snapshots are tracked
+work/
+.tmp/
+*.log

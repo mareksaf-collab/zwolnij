@@ -1,0 +1,27 @@
+OpenStreetMap data — Open Database License (ODbL) 1.0
+
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+
+The normalized database in Data/catalog.json and its identical bundled copy in
+Resources/catalog.json are derived from OpenStreetMap. The original snapshots in
+DataPipeline/inputs are also OSM data under ODbL 1.0. This derived database is
+made available under the Open Database License (ODbL) 1.0:
+
+https://opendatacommons.org/licenses/odbl/1-0/
+
+You may copy, adapt and redistribute this database subject to that license,
+including its attribution, notice and applicable share-alike requirements.
+Keep this notice with redistributed copies. The database is provided without
+any warranty of accuracy, completeness or current enforcement status.
+
+Attribution for display:
+© OpenStreetMap contributors — ODbL 1.0
+
+Source record URLs, relation versions, source tags, section-way identifiers,
+snapshot dates and structural-check provenance are retained in catalog.json.
+The complete normalized database is supplied as the machine-readable
+Data/catalog.json; Data/catalog.report.json records accepted/rejected counts.
+
+This notice concerns the OSM-derived data. It does not assign a license to the
+application source code, importer source code, trademarks or artwork.

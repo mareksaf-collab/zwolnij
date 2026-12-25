@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "scope": "Broad Europe including whole transcontinental countries and listed European territories. Acquisition scope does not certify legal availability.",
+  "countries": [
+    {
+      "code": "AL",
+      "name": "Albania",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "scope": "country",
+      "enabled": false,
+      "policyReason": "Enforcement warnings restricted: SVG Art. 98a / ASTRA.",
+      "adminLevel": "2"
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "scope": "country",
+      "enabled": false,
+      "policyReason": "Driver use restricted: StVO §23(1c).",
+      "adminLevel": "2"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "scope": "country",
+      "enabled": false,
+      "policyReason": "Exact enforcement locations restricted: Code de la route R413-15 V.",
+      "adminLevel": "2"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "scope": "country",
+      "enabled": false,
+      "policyReason": "Conservative exclusion pending legal review: SVG Art. 53a.",
+      "adminLevel": "2"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "VA",
+      "name": "Vatican City",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "scope": "country",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": "2"
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard and Jan Mayen",
+      "scope": "territory",
+      "enabled": true,
+      "policyReason": null,
+      "adminLevel": null
+    }
+  ]
+}

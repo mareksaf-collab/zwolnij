@@ -1,0 +1,325 @@
+{
+  "createdAt": "2026-12-25T13:19:03.538744+00:00",
+  "published": false,
+  "reason": "Acquisition paused while choosing the international product name. Network source also returned HTTP 504/429. Existing 320-section catalog unchanged.",
+  "countries": [
+    {
+      "countryCode": "AL",
+      "policy": "enabled",
+      "latestAcquisition": "downloaded (22229 bytes)",
+      "snapshotAt": "2026-12-25T13:10:21Z",
+      "boundaryMembershipIncluded": true,
+      "sourceRelations": 0,
+      "structurallyAccepted": 0
+    },
+    {
+      "countryCode": "AD",
+      "policy": "enabled",
+      "latestAcquisition": "downloaded (159608 bytes)",
+      "snapshotAt": "2026-12-25T13:14:21Z",
+      "boundaryMembershipIncluded": true,
+      "sourceRelations": 10,
+      "structurallyAccepted": 3
+    },
+    {
+      "countryCode": "AM",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "AT",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "AZ",
+      "policy": "enabled",
+      "latestAcquisition": "downloaded (22327 bytes)",
+      "snapshotAt": "2026-12-25T13:15:22Z",
+      "boundaryMembershipIncluded": true,
+      "sourceRelations": 0,
+      "structurallyAccepted": 0
+    },
+    {
+      "countryCode": "BA",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "BE",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "BG",
+      "policy": "enabled",
+      "latestAcquisition": "downloaded (20077 bytes)",
+      "snapshotAt": "2026-12-25T13:15:22Z",
+      "boundaryMembershipIncluded": true,
+      "sourceRelations": 0,
+      "structurallyAccepted": 0
+    },
+    {
+      "countryCode": "BY",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "CH",
+      "policy": "excludedByPolicy",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "CY",
+      "policy": "enabled",
+      "latestAcquisition": "downloaded (8655 bytes)",
+      "snapshotAt": "2026-12-25T13:16:27Z",
+      "boundaryMembershipIncluded": true,
+      "sourceRelations": 0,
+      "structurallyAccepted": 0
+    },
+    {
+      "countryCode": "CZ",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)",
+      "snapshotAt": "2026-12-25T12:40:02Z",
+      "boundaryMembershipIncluded": false,
+      "sourceRelations": 194,
+      "structurallyAccepted": 126
+    },
+    {
+      "countryCode": "DE",
+      "policy": "excludedByPolicy",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "DK",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "EE",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "ES",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "FI",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "FR",
+      "policy": "excludedByPolicy",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "GB",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 504: Gateway Timeout)"
+    },
+    {
+      "countryCode": "GE",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "GR",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "HR",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "HU",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "IE",
+      "policy": "enabled",
+      "latestAcquisition": "unavailable (HTTPError: HTTP Error 429: Too Many Requests)"
+    },
+    {
+      "countryCode": "IS",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "IT",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "KZ",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "LI",
+      "policy": "excludedByPolicy",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "LT",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "LU",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "LV",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "MC",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "MD",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "ME",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "MK",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "MT",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "NL",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "NO",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "PL",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged.",
+      "snapshotAt": "2026-12-25T12:45:05Z",
+      "boundaryMembershipIncluded": false,
+      "sourceRelations": 233,
+      "structurallyAccepted": 194
+    },
+    {
+      "countryCode": "PT",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "RO",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "RS",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "RU",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "SE",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "SI",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "SK",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "SM",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "TR",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "UA",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "VA",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "XK",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "AX",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "FO",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "GG",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "GI",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "IM",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "JE",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    },
+    {
+      "countryCode": "SJ",
+      "policy": "enabled",
+      "latestAcquisition": "Not attempted in the interrupted acquisition; current publication is unchanged."
+    }
+  ]
+}
