@@ -1,0 +1,58 @@
+name: Refresh Zwolnij European catalog
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: road-catalog-publication
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Test importer and publication behavior
+        run: python3 -m unittest discover -s DataPipeline -p 'test_*.py' -v
+      - name: Fetch and validate country snapshots
+        id: refresh
+        env:
+          OPP_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: >-
+          python3 DataPipeline/update_catalog.py
+          --output-dir current
+          --previous current/catalog.json
+          --run-report Data/latest-update-attempt.json
+          --delay 15
+      - name: Persist acquired snapshots and publish validated data
+        if: ${{ always() && !cancelled() && steps.refresh.outcome != 'skipped' }}
+        env:
+          REFRESH_OUTCOME: ${{ steps.refresh.outcome }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- DataPipeline/inputs
+          if [ -f Data/latest-update-attempt.json ]; then
+            git add -- Data/latest-update-attempt.json
+          fi
+          if [ "$REFRESH_OUTCOME" = 'success' ]; then
+            git add -- current
+          fi
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'Refresh validated European road catalog'
+          git push origin HEAD:main
