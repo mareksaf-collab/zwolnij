@@ -19,7 +19,7 @@ settings:
     DEVELOPMENT_TEAM: ""
     ENABLE_USER_SCRIPT_SANDBOXING: YES
     MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "3"
+    CURRENT_PROJECT_VERSION: "4"
     OPP_CATALOG_URL: https://raw.githubusercontent.com/mareksaf-collab/zwolnij/main/current/catalog.json
 targets:
   OPPPrototype:
