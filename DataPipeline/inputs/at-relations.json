@@ -1,0 +1,4865 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-26T10:22:36Z",
+    "timestamp_areas_base": "2026-12-26T03:52:42Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass8"},
+  "elements": [
+
+{
+  "type": "area",
+  "id": 3600016239,
+  "tags": {
+    "ISO3166-1": "AT",
+    "ISO3166-1:alpha2": "AT",
+    "ISO3166-1:alpha3": "AUT",
+    "ISO3166-1:numeric": "040",
+    "TMC:cid_58:tabcd_1:Class": "Area",
+    "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+    "TMC:cid_58:tabcd_1:LocationCode": "9",
+    "admin_level": "2",
+    "alt_name:eo": "Aŭstrujo",
+    "boundary": "administrative",
+    "currency": "EUR",
+    "default_language": "de",
+    "description": "Österreich ist ein mitteleuropäischer Binnenstaat mit rund 8,8 Millionen Einwohnern.",
+    "driving_side": "right",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg",
+    "int_name": "Austria",
+    "land_area": "administrative",
+    "name": "Österreich",
+    "name:ab": "Австриа",
+    "name:ace": "Austria",
+    "name:af": "Oostenryk",
+    "name:ak": "Austria",
+    "name:als": "Österreich",
+    "name:am": "ኦስትሪያ",
+    "name:an": "Austria",
+    "name:ang": "Ēastrīce",
+    "name:ar": "النمسا",
+    "name:arc": "ܢܡܣܐ",
+    "name:arz": "النمسا",
+    "name:as": "অষ্ট্ৰিয়া",
+    "name:ast": "Austria",
+    "name:av": "Авустур",
+    "name:ay": "Austriya",
+    "name:az": "Avstriya",
+    "name:ba": "Австрия",
+    "name:bar": "Östareich",
+    "name:bat-smg": "Austrėjė",
+    "name:bcl": "Austriya",
+    "name:be": "Аўстрыя",
+    "name:be-tarask": "Аўстрыя",
+    "name:bg": "Австрия",
+    "name:bh": "ऑस्ट्रिया",
+    "name:bi": "Austria",
+    "name:bn": "অস্ট্রিয়া",
+    "name:bo": "ཨོ་སི་ཐྲི་ཡ།",
+    "name:bpy": "অস্ট্রিয়া",
+    "name:br": "Aostria",
+    "name:bs": "Austrija",
+    "name:bug": "Austria",
+    "name:bxr": "Австри",
+    "name:ca": "Àustria",
+    "name:cbk-zam": "Austria",
+    "name:cdo": "Ó̤-dê-lé",
+    "name:ce": "Австри",
+    "name:ceb": "Awstriya",
+    "name:ch": "Austria",
+    "name:chm": "Авыстри",
+    "name:chr": "ᎠᏍᏟᏯ",
+    "name:chy": "Austria",
+    "name:ckb": "نەمسا",
+    "name:co": "Austria",
+    "name:crh": "Avstriya",
+    "name:cs": "Rakousko",
+    "name:csb": "Aùstrëjackô",
+    "name:cu": "Аѵстрїꙗ",
+    "name:cv": "Австри",
+    "name:cy": "Awstria",
+    "name:da": "Østrig",
+    "name:de": "Österreich",
+    "name:din": "Authtriya",
+    "name:diq": "Awıstırya",
+    "name:dsb": "Awstriska",
+    "name:dv": "އޮސްޓްރިއާ",
+    "name:dz": "ཨས་ཊི་ཡ",
+    "name:ee": "Austria",
+    "name:el": "Αυστρία",
+    "name:en": "Austria",
+    "name:eo": "Aŭstrio",
+    "name:es": "Austria",
+    "name:et": "Austria",
+    "name:eu": "Austria",
+    "name:ext": "Áustria",
+    "name:fa": "اتریش",
+    "name:ff": "Otiris",
+    "name:fi": "Itävalta",
+    "name:fo": "Eysturríki",
+    "name:fr": "Autriche",
+    "name:frp": "Ôtriche",
+    "name:frr": "Ååstenrik",
+    "name:fur": "Austrie",
+    "name:fy": "Eastenryk",
+    "name:ga": "An Ostair",
+    "name:gag": "Avstriya",
+    "name:gd": "An Ostair",
+    "name:gl": "Austria",
+    "name:gn": "Auteria",
+    "name:gu": "ઑસ્ટ્રિયા",
+    "name:gv": "Yn Austeyr",
+    "name:ha": "Austriya",
+    "name:hak": "O-thi-li",
+    "name:haw": "ʻAukekulia",
+    "name:he": "אוסטריה",
+    "name:hi": "ऑस्ट्रिया",
+    "name:hif": "Austria",
+    "name:hr": "Austrija",
+    "name:hsb": "Awstriska",
+    "name:ht": "Otrich",
+    "name:hu": "Ausztria",
+    "name:hy": "Ավստրիա",
+    "name:ia": "Austria",
+    "name:id": "Austria",
+    "name:ie": "Austria",
+    "name:ig": "Austria",
+    "name:ilo": "Austria",
+    "name:io": "Austria",
+    "name:is": "Austurríki",
+    "name:it": "Austria",
+    "name:ja": "オーストリア",
+    "name:jbo": "ysteraic",
+    "name:jv": "Austria",
+    "name:ka": "ავსტრია",
+    "name:kaa": "Avstriya",
+    "name:kab": "Tutrict",
+    "name:kbd": "Аустрэ",
+    "name:kg": "Autriche",
+    "name:kk": "Аустрия Республикасы",
+    "name:kl": "Østrigi",
+    "name:kn": "ಆಸ್ಟ್ರಿಯ",
+    "name:ko": "오스트리아",
+    "name:koi": "Австрия",
+    "name:krc": "Австрия",
+    "name:ksh": "Österreich",
+    "name:ku": "Awistriya",
+    "name:kv": "Австрия",
+    "name:kw": "Estrych",
+    "name:ky": "Австрия",
+    "name:la": "Austria",
+    "name:lad": "Ostria",
+    "name:lb": "Éisträich",
+    "name:lez": "Австрия",
+    "name:li": "Oosteriek",
+    "name:lij": "Austria",
+    "name:lld": "Austria",
+    "name:lmo": "Austria",
+    "name:ln": "Otrish",
+    "name:lo": "ປະເທດໂອຕະລິດ",
+    "name:lt": "Austrija",
+    "name:ltg": "Austreja",
+    "name:lv": "Austrija",
+    "name:lzh": "奧地利",
+    "name:mdf": "Австрие",
+    "name:mg": "Aotrisy",
+    "name:mhr": "Австрий",
+    "name:mi": "Ateria",
+    "name:mk": "Австрија",
+    "name:ml": "ഓസ്ട്രിയ",
+    "name:mn": "Австри",
+    "name:mr": "ऑस्ट्रिया",
+    "name:mrj": "Австри",
+    "name:ms": "Austria",
+    "name:mt": "Awstrija",
+    "name:mwl": "Áustria",
+    "name:my": "သြစတြီးယားနိုင်ငံ",
+    "name:na": "Oteriya",
+    "name:nah": "Austria",
+    "name:nan": "Ò-tē-lī",
+    "name:nds": "Öösterriek",
+    "name:nds-nl": "Oostnriek",
+    "name:ne": "अष्ट्रीया",
+    "name:new": "अस्त्रिया",
+    "name:nl": "Oostenrijk",
+    "name:nn": "Austerrike",
+    "name:no": "Østerrike",
+    "name:nov": "Austria",
+    "name:nrm": "Autriche",
+    "name:nv": "Óóswiya",
+    "name:oc": "Àustria",
+    "name:om": "Oostiriyaa",
+    "name:or": "ଅଷ୍ଟ୍ରିଆ",
+    "name:os": "Австри",
+    "name:pa": "ਆਸਟਰੀਆ",
+    "name:pag": "Austria",
+    "name:pam": "Austria",
+    "name:pap": "Austria",
+    "name:pcd": "Otriche",
+    "name:pdc": "Eestereich",
+    "name:pfl": "Eestraisch",
+    "name:pi": "आस्ट्रिया",
+    "name:pih": "Ostriya",
+    "name:pl": "Austria",
+    "name:pms": "Àustria",
+    "name:pnb": "آسٹریا",
+    "name:pnt": "Αυστρία",
+    "name:prefix:at": "Republik",
+    "name:ps": "اتريش",
+    "name:pt": "Áustria",
+    "name:qu": "Awstiriya",
+    "name:rm": "Austria",
+    "name:rmy": "Austriya",
+    "name:ro": "Austria",
+    "name:roa-rup": "Austria",
+    "name:roa-tara": "Austrie",
+    "name:ru": "Австрия",
+    "name:rue": "Австрія",
+    "name:rw": "Ositiriya",
+    "name:sa": "आस्ट्रिया",
+    "name:sah": "Австрия",
+    "name:sc": "Àustria",
+    "name:scn": "Austria",
+    "name:sco": "Austrick",
+    "name:sd": "آسٽريا",
+    "name:se": "Nuortariika",
+    "name:sh": "Austrija",
+    "name:si": "ඔස්ට්රියාව",
+    "name:sk": "Rakúsko",
+    "name:sl": "Avstrija",
+    "name:sm": "Austilia",
+    "name:smn": "Nuorttârijkkâ",
+    "name:sms": "Nuõrttväʹldd",
+    "name:sn": "Austria",
+    "name:so": "Austriya",
+    "name:sq": "Austria",
+    "name:sr": "Аустрија",
+    "name:ss": "IYosithiya",
+    "name:st": "Austria",
+    "name:stq": "Aastriek",
+    "name:su": "Austria",
+    "name:sv": "Österrike",
+    "name:sw": "Austria",
+    "name:szl": "Austryjŏ",
+    "name:ta": "ஆஸ்திரியா",
+    "name:te": "ఆస్ట్రియా",
+    "name:tet": "Áustria",
+    "name:tg": "Утриш",
+    "name:th": "ประเทศออสเตรีย",
+    "name:tk": "Awstriýa",
+    "name:tl": "Austria",
+    "name:tok": "ma Esalasi",
+    "name:tpi": "Ostria",
+    "name:tr": "Avusturya",
+    "name:ts": "Austria",
+    "name:tt": "Австрия",
+    "name:tw": "Austria",
+    "name:tzl": "Austria",
+    "name:udm": "Австрия",
+    "name:ug": "ئاۋستىرىيە",
+    "name:uk": "Австрія",
+    "name:ur": "آسٹریا",
+    "name:uz": "Avstriya",
+    "name:vec": "Àustria",
+    "name:vep": "Avstrii",
+    "name:vi": "Áo",
+    "name:vls": "Ôostnryk",
+    "name:vo": "Lösterän",
+    "name:vro": "Austria",
+    "name:wa": "Otriche",
+    "name:war": "Austrya",
+    "name:wo": "Otris",
+    "name:wuu": "奥地利",
+    "name:xal": "Өстрмүдин Орн",
+    "name:xmf": "ავსტრია",
+    "name:yi": "עסטרייך",
+    "name:yo": "Austríà",
+    "name:yue": "奧地利",
+    "name:za": "Audeihleih",
+    "name:zea": "Oesteriek",
+    "name:zh": "奧地利",
+    "name:zh-Hans": "奥地利",
+    "name:zh-Hant": "奧地利",
+    "name:zu": "I-Ostriya",
+    "official_name": "Republik Österreich",
+    "official_name:be": "Рэспубліка Аўстрыя",
+    "official_name:be-tarask": "Рэспубліка Аўстрыя",
+    "official_name:ca": "República d'Àustria",
+    "official_name:ckb": "کۆماری نەمسا",
+    "official_name:cs": "Rakouská republika",
+    "official_name:el": "Δημοκρατία της Αυστρίας",
+    "official_name:eo": "Respubliko Aŭstrio",
+    "official_name:hu": "Osztrák Köztársaság",
+    "official_name:mi": "Whenua Ateria",
+    "population": "8932664",
+    "population:date": "2021-01-01",
+    "ref:at:gkz": "0",
+    "source:name:oc": "ieo-bdtopoc",
+    "source:population": "statistik.at",
+    "timezone": "Europe/Vienna",
+    "type": "boundary",
+    "wikidata": "Q40",
+    "wikimedia_commons": "Category:Austria",
+    "wikipedia": "de:Österreich"
+  }
+},
+{
+  "type": "relation",
+  "id": 276562,
+  "timestamp": "2024-01-25T10:04:52Z",
+  "version": 7,
+  "changeset": 146666062,
+  "user": "wolfgang8",
+  "uid": 3797642,
+  "bounds": {
+    "minlat": 48.4938447,
+    "minlon": 15.5158160,
+    "maxlat": 48.5063693,
+    "maxlon": 15.5710230
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1798766902,
+      "role": "from",
+      "lat": 48.5063693,
+      "lon": 15.5158784
+    },
+    {
+      "type": "node",
+      "ref": 431614340,
+      "role": "device",
+      "lat": 48.5063269,
+      "lon": 15.5158160
+    },
+    {
+      "type": "node",
+      "ref": 2346762288,
+      "role": "to",
+      "lat": 48.4938919,
+      "lon": 15.5710230
+    },
+    {
+      "type": "node",
+      "ref": 2346762287,
+      "role": "device",
+      "lat": 48.4938447,
+      "lon": 15.5709740
+    },
+    {
+      "type": "way",
+      "ref": 500671332,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5061536, "lon": 15.5161963 },
+         { "lat": 48.5062464, "lon": 15.5160581 },
+         { "lat": 48.5063693, "lon": 15.5158784 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671333,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5055792, "lon": 15.5173650 },
+         { "lat": 48.5056631, "lon": 15.5171552 },
+         { "lat": 48.5057426, "lon": 15.5169701 },
+         { "lat": 48.5058613, "lon": 15.5167193 },
+         { "lat": 48.5059994, "lon": 15.5164591 },
+         { "lat": 48.5061536, "lon": 15.5161963 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671335,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5049656, "lon": 15.5197847 },
+         { "lat": 48.5050976, "lon": 15.5191319 },
+         { "lat": 48.5052037, "lon": 15.5186438 },
+         { "lat": 48.5053135, "lon": 15.5181945 },
+         { "lat": 48.5054103, "lon": 15.5178599 },
+         { "lat": 48.5055196, "lon": 15.5175253 },
+         { "lat": 48.5055792, "lon": 15.5173650 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233617,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5045323, "lon": 15.5219224 },
+         { "lat": 48.5049656, "lon": 15.5197847 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 33581506,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5043209, "lon": 15.5229597 },
+         { "lat": 48.5043779, "lon": 15.5226798 },
+         { "lat": 48.5044728, "lon": 15.5222145 },
+         { "lat": 48.5045323, "lon": 15.5219224 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 815848932,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5043068, "lon": 15.5230328 },
+         { "lat": 48.5043209, "lon": 15.5229597 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233618,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5042232, "lon": 15.5234304 },
+         { "lat": 48.5043068, "lon": 15.5230328 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233619,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5040074, "lon": 15.5244958 },
+         { "lat": 48.5042232, "lon": 15.5234304 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 41763973,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5038416, "lon": 15.5253281 },
+         { "lat": 48.5039642, "lon": 15.5247203 },
+         { "lat": 48.5040074, "lon": 15.5244958 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671342,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5033992, "lon": 15.5274870 },
+         { "lat": 48.5038416, "lon": 15.5253281 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671341,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5028551, "lon": 15.5301842 },
+         { "lat": 48.5031557, "lon": 15.5286990 },
+         { "lat": 48.5031734, "lon": 15.5286115 },
+         { "lat": 48.5033992, "lon": 15.5274870 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671339,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5022934, "lon": 15.5329535 },
+         { "lat": 48.5024674, "lon": 15.5320890 },
+         { "lat": 48.5027136, "lon": 15.5308816 },
+         { "lat": 48.5028551, "lon": 15.5301842 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671336,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5024412, "lon": 15.5408002 },
+         { "lat": 48.5024443, "lon": 15.5405380 },
+         { "lat": 48.5024413, "lon": 15.5402822 },
+         { "lat": 48.5024407, "lon": 15.5402329 },
+         { "lat": 48.5024203, "lon": 15.5399171 },
+         { "lat": 48.5024109, "lon": 15.5398254 },
+         { "lat": 48.5023918, "lon": 15.5396401 },
+         { "lat": 48.5023501, "lon": 15.5393739 },
+         { "lat": 48.5023012, "lon": 15.5391325 },
+         { "lat": 48.5022372, "lon": 15.5388717 },
+         { "lat": 48.5020542, "lon": 15.5382051 },
+         { "lat": 48.5019831, "lon": 15.5379336 },
+         { "lat": 48.5019133, "lon": 15.5376177 },
+         { "lat": 48.5018551, "lon": 15.5372751 },
+         { "lat": 48.5018174, "lon": 15.5369532 },
+         { "lat": 48.5017911, "lon": 15.5366320 },
+         { "lat": 48.5017827, "lon": 15.5362947 },
+         { "lat": 48.5017894, "lon": 15.5359393 },
+         { "lat": 48.5018138, "lon": 15.5355980 },
+         { "lat": 48.5018591, "lon": 15.5352118 },
+         { "lat": 48.5019102, "lon": 15.5348893 },
+         { "lat": 48.5019833, "lon": 15.5344984 },
+         { "lat": 48.5020583, "lon": 15.5341109 },
+         { "lat": 48.5022934, "lon": 15.5329535 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404116,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5020866, "lon": 15.5477954 },
+         { "lat": 48.5020937, "lon": 15.5475875 },
+         { "lat": 48.5020919, "lon": 15.5473421 },
+         { "lat": 48.5020768, "lon": 15.5470497 },
+         { "lat": 48.5020484, "lon": 15.5467232 },
+         { "lat": 48.5020120, "lon": 15.5464241 },
+         { "lat": 48.5019489, "lon": 15.5460358 },
+         { "lat": 48.5018533, "lon": 15.5455028 },
+         { "lat": 48.5017969, "lon": 15.5451762 },
+         { "lat": 48.5017671, "lon": 15.5449127 },
+         { "lat": 48.5017455, "lon": 15.5446160 },
+         { "lat": 48.5017436, "lon": 15.5443769 },
+         { "lat": 48.5017534, "lon": 15.5440919 },
+         { "lat": 48.5017691, "lon": 15.5439199 },
+         { "lat": 48.5017774, "lon": 15.5438297 },
+         { "lat": 48.5018191, "lon": 15.5435468 },
+         { "lat": 48.5018738, "lon": 15.5432913 },
+         { "lat": 48.5019493, "lon": 15.5430036 },
+         { "lat": 48.5020351, "lon": 15.5427213 },
+         { "lat": 48.5021608, "lon": 15.5423331 },
+         { "lat": 48.5022692, "lon": 15.5419609 },
+         { "lat": 48.5023202, "lon": 15.5417526 },
+         { "lat": 48.5023385, "lon": 15.5416779 },
+         { "lat": 48.5023865, "lon": 15.5413916 },
+         { "lat": 48.5024225, "lon": 15.5411053 },
+         { "lat": 48.5024412, "lon": 15.5408002 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671337,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5015677, "lon": 15.5537331 },
+         { "lat": 48.5016476, "lon": 15.5535427 },
+         { "lat": 48.5017312, "lon": 15.5533100 },
+         { "lat": 48.5018014, "lon": 15.5530699 },
+         { "lat": 48.5018691, "lon": 15.5527714 },
+         { "lat": 48.5019187, "lon": 15.5524906 },
+         { "lat": 48.5019564, "lon": 15.5522002 },
+         { "lat": 48.5019911, "lon": 15.5518851 },
+         { "lat": 48.5020084, "lon": 15.5516316 },
+         { "lat": 48.5020182, "lon": 15.5513587 },
+         { "lat": 48.5020155, "lon": 15.5510301 },
+         { "lat": 48.5020049, "lon": 15.5507103 },
+         { "lat": 48.5020021, "lon": 15.5506549 },
+         { "lat": 48.5019760, "lon": 15.5501302 },
+         { "lat": 48.5019649, "lon": 15.5498265 },
+         { "lat": 48.5019640, "lon": 15.5495951 },
+         { "lat": 48.5019751, "lon": 15.5493343 },
+         { "lat": 48.5019937, "lon": 15.5490399 },
+         { "lat": 48.5020246, "lon": 15.5486740 },
+         { "lat": 48.5020635, "lon": 15.5482145 },
+         { "lat": 48.5020866, "lon": 15.5477954 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671338,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5004706, "lon": 15.5552170 },
+         { "lat": 48.5005377, "lon": 15.5551044 },
+         { "lat": 48.5006293, "lon": 15.5549676 },
+         { "lat": 48.5007421, "lon": 15.5548221 },
+         { "lat": 48.5008611, "lon": 15.5546765 },
+         { "lat": 48.5010931, "lon": 15.5544251 },
+         { "lat": 48.5012478, "lon": 15.5542400 },
+         { "lat": 48.5013708, "lon": 15.5540738 },
+         { "lat": 48.5014766, "lon": 15.5539054 },
+         { "lat": 48.5015677, "lon": 15.5537331 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404110,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4998996, "lon": 15.5565153 },
+         { "lat": 48.5002041, "lon": 15.5557763 },
+         { "lat": 48.5003098, "lon": 15.5555295 },
+         { "lat": 48.5003951, "lon": 15.5553532 },
+         { "lat": 48.5004706, "lon": 15.5552170 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671344,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4990661, "lon": 15.5582962 },
+         { "lat": 48.4993758, "lon": 15.5576666 },
+         { "lat": 48.4995816, "lon": 15.5572334 },
+         { "lat": 48.4997326, "lon": 15.5568995 },
+         { "lat": 48.4998996, "lon": 15.5565153 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671343,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4986916, "lon": 15.5590184 },
+         { "lat": 48.4988182, "lon": 15.5587871 },
+         { "lat": 48.4989631, "lon": 15.5585054 },
+         { "lat": 48.4990661, "lon": 15.5582962 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404112,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4961673, "lon": 15.5659613 },
+         { "lat": 48.4963779, "lon": 15.5655026 },
+         { "lat": 48.4965406, "lon": 15.5650755 },
+         { "lat": 48.4966885, "lon": 15.5645867 },
+         { "lat": 48.4967800, "lon": 15.5642554 },
+         { "lat": 48.4968649, "lon": 15.5638967 },
+         { "lat": 48.4969435, "lon": 15.5634977 },
+         { "lat": 48.4969977, "lon": 15.5631805 },
+         { "lat": 48.4970431, "lon": 15.5628607 },
+         { "lat": 48.4971182, "lon": 15.5622552 },
+         { "lat": 48.4971613, "lon": 15.5619708 },
+         { "lat": 48.4971986, "lon": 15.5617636 },
+         { "lat": 48.4972387, "lon": 15.5615869 },
+         { "lat": 48.4972928, "lon": 15.5613875 },
+         { "lat": 48.4973492, "lon": 15.5612118 },
+         { "lat": 48.4974172, "lon": 15.5610220 },
+         { "lat": 48.4975010, "lon": 15.5608226 },
+         { "lat": 48.4975909, "lon": 15.5606452 },
+         { "lat": 48.4976909, "lon": 15.5604742 },
+         { "lat": 48.4977089, "lon": 15.5604470 },
+         { "lat": 48.4978073, "lon": 15.5602985 },
+         { "lat": 48.4979322, "lon": 15.5601275 },
+         { "lat": 48.4981459, "lon": 15.5598579 },
+         { "lat": 48.4982668, "lon": 15.5596957 },
+         { "lat": 48.4984134, "lon": 15.5594871 },
+         { "lat": 48.4985529, "lon": 15.5592632 },
+         { "lat": 48.4986916, "lon": 15.5590184 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671345,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4960424, "lon": 15.5662161 },
+         { "lat": 48.4961673, "lon": 15.5659613 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671346,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4948573, "lon": 15.5686972 },
+         { "lat": 48.4951235, "lon": 15.5680870 },
+         { "lat": 48.4954083, "lon": 15.5674861 },
+         { "lat": 48.4955829, "lon": 15.5671362 },
+         { "lat": 48.4956242, "lon": 15.5670536 },
+         { "lat": 48.4960424, "lon": 15.5662161 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671347,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4938919, "lon": 15.5710230 },
+         { "lat": 48.4948573, "lon": 15.5686972 }
+      ]
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "100",
+    "note": "Section Control in Richtung Krems",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 3003021,
+  "timestamp": "2024-01-25T09:31:32Z",
+  "version": 3,
+  "changeset": 146664733,
+  "user": "wolfgang8",
+  "uid": 3797642,
+  "bounds": {
+    "minlat": 48.4938919,
+    "minlon": 15.5158784,
+    "maxlat": 48.5063693,
+    "maxlon": 15.5710729
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2346762288,
+      "role": "from",
+      "lat": 48.4938919,
+      "lon": 15.5710230
+    },
+    {
+      "type": "node",
+      "ref": 2346762286,
+      "role": "device",
+      "lat": 48.4939468,
+      "lon": 15.5710729
+    },
+    {
+      "type": "node",
+      "ref": 1798766902,
+      "role": "to",
+      "lat": 48.5063693,
+      "lon": 15.5158784
+    },
+    {
+      "type": "node",
+      "ref": 2346762289,
+      "role": "device",
+      "lat": 48.5061872,
+      "lon": 15.5162766
+    },
+    {
+      "type": "way",
+      "ref": 500671347,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4938919, "lon": 15.5710230 },
+         { "lat": 48.4948573, "lon": 15.5686972 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671346,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4948573, "lon": 15.5686972 },
+         { "lat": 48.4951235, "lon": 15.5680870 },
+         { "lat": 48.4954083, "lon": 15.5674861 },
+         { "lat": 48.4955829, "lon": 15.5671362 },
+         { "lat": 48.4956242, "lon": 15.5670536 },
+         { "lat": 48.4960424, "lon": 15.5662161 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671345,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4960424, "lon": 15.5662161 },
+         { "lat": 48.4961673, "lon": 15.5659613 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404112,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4961673, "lon": 15.5659613 },
+         { "lat": 48.4963779, "lon": 15.5655026 },
+         { "lat": 48.4965406, "lon": 15.5650755 },
+         { "lat": 48.4966885, "lon": 15.5645867 },
+         { "lat": 48.4967800, "lon": 15.5642554 },
+         { "lat": 48.4968649, "lon": 15.5638967 },
+         { "lat": 48.4969435, "lon": 15.5634977 },
+         { "lat": 48.4969977, "lon": 15.5631805 },
+         { "lat": 48.4970431, "lon": 15.5628607 },
+         { "lat": 48.4971182, "lon": 15.5622552 },
+         { "lat": 48.4971613, "lon": 15.5619708 },
+         { "lat": 48.4971986, "lon": 15.5617636 },
+         { "lat": 48.4972387, "lon": 15.5615869 },
+         { "lat": 48.4972928, "lon": 15.5613875 },
+         { "lat": 48.4973492, "lon": 15.5612118 },
+         { "lat": 48.4974172, "lon": 15.5610220 },
+         { "lat": 48.4975010, "lon": 15.5608226 },
+         { "lat": 48.4975909, "lon": 15.5606452 },
+         { "lat": 48.4976909, "lon": 15.5604742 },
+         { "lat": 48.4977089, "lon": 15.5604470 },
+         { "lat": 48.4978073, "lon": 15.5602985 },
+         { "lat": 48.4979322, "lon": 15.5601275 },
+         { "lat": 48.4981459, "lon": 15.5598579 },
+         { "lat": 48.4982668, "lon": 15.5596957 },
+         { "lat": 48.4984134, "lon": 15.5594871 },
+         { "lat": 48.4985529, "lon": 15.5592632 },
+         { "lat": 48.4986916, "lon": 15.5590184 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671343,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4986916, "lon": 15.5590184 },
+         { "lat": 48.4988182, "lon": 15.5587871 },
+         { "lat": 48.4989631, "lon": 15.5585054 },
+         { "lat": 48.4990661, "lon": 15.5582962 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671344,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4990661, "lon": 15.5582962 },
+         { "lat": 48.4993758, "lon": 15.5576666 },
+         { "lat": 48.4995816, "lon": 15.5572334 },
+         { "lat": 48.4997326, "lon": 15.5568995 },
+         { "lat": 48.4998996, "lon": 15.5565153 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404110,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.4998996, "lon": 15.5565153 },
+         { "lat": 48.5002041, "lon": 15.5557763 },
+         { "lat": 48.5003098, "lon": 15.5555295 },
+         { "lat": 48.5003951, "lon": 15.5553532 },
+         { "lat": 48.5004706, "lon": 15.5552170 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671338,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5004706, "lon": 15.5552170 },
+         { "lat": 48.5005377, "lon": 15.5551044 },
+         { "lat": 48.5006293, "lon": 15.5549676 },
+         { "lat": 48.5007421, "lon": 15.5548221 },
+         { "lat": 48.5008611, "lon": 15.5546765 },
+         { "lat": 48.5010931, "lon": 15.5544251 },
+         { "lat": 48.5012478, "lon": 15.5542400 },
+         { "lat": 48.5013708, "lon": 15.5540738 },
+         { "lat": 48.5014766, "lon": 15.5539054 },
+         { "lat": 48.5015677, "lon": 15.5537331 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671337,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5015677, "lon": 15.5537331 },
+         { "lat": 48.5016476, "lon": 15.5535427 },
+         { "lat": 48.5017312, "lon": 15.5533100 },
+         { "lat": 48.5018014, "lon": 15.5530699 },
+         { "lat": 48.5018691, "lon": 15.5527714 },
+         { "lat": 48.5019187, "lon": 15.5524906 },
+         { "lat": 48.5019564, "lon": 15.5522002 },
+         { "lat": 48.5019911, "lon": 15.5518851 },
+         { "lat": 48.5020084, "lon": 15.5516316 },
+         { "lat": 48.5020182, "lon": 15.5513587 },
+         { "lat": 48.5020155, "lon": 15.5510301 },
+         { "lat": 48.5020049, "lon": 15.5507103 },
+         { "lat": 48.5020021, "lon": 15.5506549 },
+         { "lat": 48.5019760, "lon": 15.5501302 },
+         { "lat": 48.5019649, "lon": 15.5498265 },
+         { "lat": 48.5019640, "lon": 15.5495951 },
+         { "lat": 48.5019751, "lon": 15.5493343 },
+         { "lat": 48.5019937, "lon": 15.5490399 },
+         { "lat": 48.5020246, "lon": 15.5486740 },
+         { "lat": 48.5020635, "lon": 15.5482145 },
+         { "lat": 48.5020866, "lon": 15.5477954 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 272404116,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5020866, "lon": 15.5477954 },
+         { "lat": 48.5020937, "lon": 15.5475875 },
+         { "lat": 48.5020919, "lon": 15.5473421 },
+         { "lat": 48.5020768, "lon": 15.5470497 },
+         { "lat": 48.5020484, "lon": 15.5467232 },
+         { "lat": 48.5020120, "lon": 15.5464241 },
+         { "lat": 48.5019489, "lon": 15.5460358 },
+         { "lat": 48.5018533, "lon": 15.5455028 },
+         { "lat": 48.5017969, "lon": 15.5451762 },
+         { "lat": 48.5017671, "lon": 15.5449127 },
+         { "lat": 48.5017455, "lon": 15.5446160 },
+         { "lat": 48.5017436, "lon": 15.5443769 },
+         { "lat": 48.5017534, "lon": 15.5440919 },
+         { "lat": 48.5017691, "lon": 15.5439199 },
+         { "lat": 48.5017774, "lon": 15.5438297 },
+         { "lat": 48.5018191, "lon": 15.5435468 },
+         { "lat": 48.5018738, "lon": 15.5432913 },
+         { "lat": 48.5019493, "lon": 15.5430036 },
+         { "lat": 48.5020351, "lon": 15.5427213 },
+         { "lat": 48.5021608, "lon": 15.5423331 },
+         { "lat": 48.5022692, "lon": 15.5419609 },
+         { "lat": 48.5023202, "lon": 15.5417526 },
+         { "lat": 48.5023385, "lon": 15.5416779 },
+         { "lat": 48.5023865, "lon": 15.5413916 },
+         { "lat": 48.5024225, "lon": 15.5411053 },
+         { "lat": 48.5024412, "lon": 15.5408002 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671336,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5024412, "lon": 15.5408002 },
+         { "lat": 48.5024443, "lon": 15.5405380 },
+         { "lat": 48.5024413, "lon": 15.5402822 },
+         { "lat": 48.5024407, "lon": 15.5402329 },
+         { "lat": 48.5024203, "lon": 15.5399171 },
+         { "lat": 48.5024109, "lon": 15.5398254 },
+         { "lat": 48.5023918, "lon": 15.5396401 },
+         { "lat": 48.5023501, "lon": 15.5393739 },
+         { "lat": 48.5023012, "lon": 15.5391325 },
+         { "lat": 48.5022372, "lon": 15.5388717 },
+         { "lat": 48.5020542, "lon": 15.5382051 },
+         { "lat": 48.5019831, "lon": 15.5379336 },
+         { "lat": 48.5019133, "lon": 15.5376177 },
+         { "lat": 48.5018551, "lon": 15.5372751 },
+         { "lat": 48.5018174, "lon": 15.5369532 },
+         { "lat": 48.5017911, "lon": 15.5366320 },
+         { "lat": 48.5017827, "lon": 15.5362947 },
+         { "lat": 48.5017894, "lon": 15.5359393 },
+         { "lat": 48.5018138, "lon": 15.5355980 },
+         { "lat": 48.5018591, "lon": 15.5352118 },
+         { "lat": 48.5019102, "lon": 15.5348893 },
+         { "lat": 48.5019833, "lon": 15.5344984 },
+         { "lat": 48.5020583, "lon": 15.5341109 },
+         { "lat": 48.5022934, "lon": 15.5329535 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671339,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5022934, "lon": 15.5329535 },
+         { "lat": 48.5024674, "lon": 15.5320890 },
+         { "lat": 48.5027136, "lon": 15.5308816 },
+         { "lat": 48.5028551, "lon": 15.5301842 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671341,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5028551, "lon": 15.5301842 },
+         { "lat": 48.5031557, "lon": 15.5286990 },
+         { "lat": 48.5031734, "lon": 15.5286115 },
+         { "lat": 48.5033992, "lon": 15.5274870 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671342,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5033992, "lon": 15.5274870 },
+         { "lat": 48.5038416, "lon": 15.5253281 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 41763973,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5038416, "lon": 15.5253281 },
+         { "lat": 48.5039642, "lon": 15.5247203 },
+         { "lat": 48.5040074, "lon": 15.5244958 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233619,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5040074, "lon": 15.5244958 },
+         { "lat": 48.5042232, "lon": 15.5234304 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233618,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5042232, "lon": 15.5234304 },
+         { "lat": 48.5043068, "lon": 15.5230328 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 815848932,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5043068, "lon": 15.5230328 },
+         { "lat": 48.5043209, "lon": 15.5229597 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 33581506,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5043209, "lon": 15.5229597 },
+         { "lat": 48.5043779, "lon": 15.5226798 },
+         { "lat": 48.5044728, "lon": 15.5222145 },
+         { "lat": 48.5045323, "lon": 15.5219224 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 461233617,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5045323, "lon": 15.5219224 },
+         { "lat": 48.5049656, "lon": 15.5197847 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671335,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5049656, "lon": 15.5197847 },
+         { "lat": 48.5050976, "lon": 15.5191319 },
+         { "lat": 48.5052037, "lon": 15.5186438 },
+         { "lat": 48.5053135, "lon": 15.5181945 },
+         { "lat": 48.5054103, "lon": 15.5178599 },
+         { "lat": 48.5055196, "lon": 15.5175253 },
+         { "lat": 48.5055792, "lon": 15.5173650 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671333,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5055792, "lon": 15.5173650 },
+         { "lat": 48.5056631, "lon": 15.5171552 },
+         { "lat": 48.5057426, "lon": 15.5169701 },
+         { "lat": 48.5058613, "lon": 15.5167193 },
+         { "lat": 48.5059994, "lon": 15.5164591 },
+         { "lat": 48.5061536, "lon": 15.5161963 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 500671332,
+      "role": "section",
+      "geometry": [
+         { "lat": 48.5061536, "lon": 15.5161963 },
+         { "lat": 48.5062464, "lon": 15.5160581 },
+         { "lat": 48.5063693, "lon": 15.5158784 }
+      ]
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "100",
+    "note": "Section Control in Richtung Gföhl",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17820940,
+  "timestamp": "2024-07-09T20:13:12Z",
+  "version": 1,
+  "changeset": 153759037,
+  "user": "rafalwlo",
+  "uid": 10204337,
+  "bounds": {
+    "minlat": 48.2521086,
+    "minlon": 16.3733663,
+    "maxlat": 48.2555939,
+    "maxlon": 16.3814395
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12044565307,
+      "role": "device",
+      "lat": 48.2555939,
+      "lon": 16.3813500
+    },
+    {
+      "type": "node",
+      "ref": 12044565310,
+      "role": "device",
+      "lat": 48.2525499,
+      "lon": 16.3740276
+    },
+    {
+      "type": "node",
+      "ref": 12044565311,
+      "role": "device",
+      "lat": 48.2521086,
+      "lon": 16.3733663
+    },
+    {
+      "type": "node",
+      "ref": 10292021295,
+      "role": "from",
+      "lat": 48.2555809,
+      "lon": 16.3814395
+    },
+    {
+      "type": "node",
+      "ref": 696631,
+      "role": "to",
+      "lat": 48.2521419,
+      "lon": 16.3734693
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17820941,
+  "timestamp": "2024-07-09T20:13:12Z",
+  "version": 1,
+  "changeset": 153759037,
+  "user": "rafalwlo",
+  "uid": 10204337,
+  "bounds": {
+    "minlat": 48.2525328,
+    "minlon": 16.3744258,
+    "maxlat": 48.2557082,
+    "maxlon": 16.3819837
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12044565312,
+      "role": "device",
+      "lat": 48.2525328,
+      "lon": 16.3745040
+    },
+    {
+      "type": "node",
+      "ref": 12044565308,
+      "role": "device",
+      "lat": 48.2552776,
+      "lon": 16.3810380
+    },
+    {
+      "type": "node",
+      "ref": 12044565309,
+      "role": "device",
+      "lat": 48.2556014,
+      "lon": 16.3818430
+    },
+    {
+      "type": "node",
+      "ref": 6296086458,
+      "role": "from",
+      "lat": 48.2525958,
+      "lon": 16.3744258
+    },
+    {
+      "type": "node",
+      "ref": 696624,
+      "role": "to",
+      "lat": 48.2557082,
+      "lon": 16.3819837
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18087739,
+  "timestamp": "2025-12-01T09:43:38Z",
+  "version": 2,
+  "changeset": 175348883,
+  "user": "fs_LT",
+  "uid": 10766409,
+  "bounds": {
+    "minlat": 47.0193052,
+    "minlon": 11.4809127,
+    "maxlat": 47.0337013,
+    "maxlon": 11.5051201
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11586609211,
+      "role": "to",
+      "lat": 47.0336617,
+      "lon": 11.4809127
+    },
+    {
+      "type": "node",
+      "ref": 12198655384,
+      "role": "device",
+      "lat": 47.0337013,
+      "lon": 11.4810250
+    },
+    {
+      "type": "node",
+      "ref": 13344190479,
+      "role": "device",
+      "lat": 47.0193052,
+      "lon": 11.5051201
+    },
+    {
+      "type": "way",
+      "ref": 154201268,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0328223, "lon": 11.4834737 },
+         { "lat": 47.0329391, "lon": 11.4832207 },
+         { "lat": 47.0331008, "lon": 11.4828425 },
+         { "lat": 47.0332300, "lon": 11.4825077 },
+         { "lat": 47.0333681, "lon": 11.4821237 },
+         { "lat": 47.0334864, "lon": 11.4817022 },
+         { "lat": 47.0335900, "lon": 11.4812637 },
+         { "lat": 47.0336617, "lon": 11.4809127 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 44572234,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0229648, "lon": 11.5016964 },
+         { "lat": 47.0232283, "lon": 11.5015153 },
+         { "lat": 47.0234728, "lon": 11.5013065 },
+         { "lat": 47.0238253, "lon": 11.5009689 },
+         { "lat": 47.0243063, "lon": 11.5003940 },
+         { "lat": 47.0245563, "lon": 11.5000215 },
+         { "lat": 47.0247479, "lon": 11.4996762 },
+         { "lat": 47.0249994, "lon": 11.4991343 },
+         { "lat": 47.0251667, "lon": 11.4987364 },
+         { "lat": 47.0253409, "lon": 11.4981950 },
+         { "lat": 47.0254901, "lon": 11.4976080 },
+         { "lat": 47.0258302, "lon": 11.4956919 },
+         { "lat": 47.0260188, "lon": 11.4948129 },
+         { "lat": 47.0262738, "lon": 11.4939248 },
+         { "lat": 47.0266063, "lon": 11.4930116 },
+         { "lat": 47.0266595, "lon": 11.4928785 },
+         { "lat": 47.0270513, "lon": 11.4920482 },
+         { "lat": 47.0276961, "lon": 11.4909594 },
+         { "lat": 47.0296346, "lon": 11.4881957 },
+         { "lat": 47.0305095, "lon": 11.4869368 },
+         { "lat": 47.0317864, "lon": 11.4851379 },
+         { "lat": 47.0322901, "lon": 11.4843928 },
+         { "lat": 47.0326031, "lon": 11.4838757 },
+         { "lat": 47.0327993, "lon": 11.4835175 },
+         { "lat": 47.0328223, "lon": 11.4834737 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 159160026,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0193698, "lon": 11.5049956 },
+         { "lat": 47.0204271, "lon": 11.5034558 },
+         { "lat": 47.0206336, "lon": 11.5031715 },
+         { "lat": 47.0208689, "lon": 11.5029020 },
+         { "lat": 47.0212765, "lon": 11.5025504 },
+         { "lat": 47.0216287, "lon": 11.5023324 },
+         { "lat": 47.0219677, "lon": 11.5021598 },
+         { "lat": 47.0225439, "lon": 11.5019239 },
+         { "lat": 47.0227120, "lon": 11.5018424 },
+         { "lat": 47.0229648, "lon": 11.5016964 }
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 14602309,
+      "role": "from",
+      "lat": 47.0193698,
+      "lon": 11.5049956
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "60",
+    "note": "ab 01.12.2025 wird aus den bisherigen Frontblitzern eine Section Control in beide Fahrtrichtungen zwischen KM 30,25 und KM 32,75; siehe https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013010",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013010",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18087740,
+  "timestamp": "2025-12-01T09:43:38Z",
+  "version": 2,
+  "changeset": 175348883,
+  "user": "fs_LT",
+  "uid": 10766409,
+  "bounds": {
+    "minlat": 47.0186459,
+    "minlon": 11.4809326,
+    "maxlat": 47.0335757,
+    "maxlon": 11.5057101
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12198655391,
+      "role": "to",
+      "lat": 47.0191607,
+      "lon": 11.5050680
+    },
+    {
+      "type": "node",
+      "ref": 12198655389,
+      "role": "device",
+      "lat": 47.0191536,
+      "lon": 11.5049231
+    },
+    {
+      "type": "node",
+      "ref": 13344190480,
+      "role": "device",
+      "lat": 47.0335214,
+      "lon": 11.4809669
+    },
+    {
+      "type": "node",
+      "ref": 11646834185,
+      "role": "from",
+      "lat": 47.0335757,
+      "lon": 11.4809326
+    },
+    {
+      "type": "way",
+      "ref": 159160021,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0196473, "lon": 11.5043856 },
+         { "lat": 47.0193218, "lon": 11.5048659 },
+         { "lat": 47.0191607, "lon": 11.5050680 },
+         { "lat": 47.0187241, "lon": 11.5056159 },
+         { "lat": 47.0186459, "lon": 11.5057101 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 159160023,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0229337, "lon": 11.5015747 },
+         { "lat": 47.0224783, "lon": 11.5018094 },
+         { "lat": 47.0219691, "lon": 11.5020431 },
+         { "lat": 47.0215642, "lon": 11.5022445 },
+         { "lat": 47.0212379, "lon": 11.5024466 },
+         { "lat": 47.0208236, "lon": 11.5028078 },
+         { "lat": 47.0205887, "lon": 11.5030594 },
+         { "lat": 47.0202564, "lon": 11.5035205 },
+         { "lat": 47.0196473, "lon": 11.5043856 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 44572235,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0327503, "lon": 11.4834041 },
+         { "lat": 47.0327308, "lon": 11.4834369 },
+         { "lat": 47.0325327, "lon": 11.4838088 },
+         { "lat": 47.0322383, "lon": 11.4842955 },
+         { "lat": 47.0317149, "lon": 11.4850734 },
+         { "lat": 47.0304409, "lon": 11.4868594 },
+         { "lat": 47.0295694, "lon": 11.4881025 },
+         { "lat": 47.0276422, "lon": 11.4908590 },
+         { "lat": 47.0269891, "lon": 11.4919661 },
+         { "lat": 47.0265967, "lon": 11.4928122 },
+         { "lat": 47.0265398, "lon": 11.4929677 },
+         { "lat": 47.0261954, "lon": 11.4938782 },
+         { "lat": 47.0259276, "lon": 11.4948129 },
+         { "lat": 47.0257493, "lon": 11.4956402 },
+         { "lat": 47.0254217, "lon": 11.4975533 },
+         { "lat": 47.0252641, "lon": 11.4981494 },
+         { "lat": 47.0250921, "lon": 11.4986817 },
+         { "lat": 47.0249335, "lon": 11.4990872 },
+         { "lat": 47.0246836, "lon": 11.4996032 },
+         { "lat": 47.0244850, "lon": 11.4999576 },
+         { "lat": 47.0242503, "lon": 11.5003119 },
+         { "lat": 47.0238190, "lon": 11.5008290 },
+         { "lat": 47.0233961, "lon": 11.5012213 },
+         { "lat": 47.0231625, "lon": 11.5014210 },
+         { "lat": 47.0229337, "lon": 11.5015747 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 44572220,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.0335757, "lon": 11.4809326 },
+         { "lat": 47.0335104, "lon": 11.4812503 },
+         { "lat": 47.0334215, "lon": 11.4816074 },
+         { "lat": 47.0332902, "lon": 11.4820620 },
+         { "lat": 47.0331564, "lon": 11.4824527 },
+         { "lat": 47.0330229, "lon": 11.4827961 },
+         { "lat": 47.0328775, "lon": 11.4831290 },
+         { "lat": 47.0327503, "lon": 11.4834041 }
+      ]
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "60",
+    "note": "ab 01.12.2025 wird aus den bisherigen Frontblitzern eine Section Control in beide Fahrtrichtungen zwischen KM 30,25 und KM 32,75; siehe https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013010",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013010",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19001458,
+  "timestamp": "2025-04-17T12:32:29Z",
+  "version": 1,
+  "changeset": 165069751,
+  "user": "StVeit_Maps",
+  "uid": 20093009,
+  "bounds": {
+    "minlat": 47.3153807,
+    "minlon": 13.1313514,
+    "maxlat": 47.3259640,
+    "maxlon": 13.1645028
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12762215943,
+      "role": "device",
+      "lat": 47.3153807,
+      "lon": 13.1313514
+    },
+    {
+      "type": "node",
+      "ref": 12762215947,
+      "role": "device",
+      "lat": 47.3160252,
+      "lon": 13.1319905
+    },
+    {
+      "type": "node",
+      "ref": 1735268339,
+      "role": "from",
+      "lat": 47.3155585,
+      "lon": 13.1314295
+    },
+    {
+      "type": "way",
+      "ref": 192504104,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3160673, "lon": 13.1318998 },
+         { "lat": 47.3159085, "lon": 13.1317530 },
+         { "lat": 47.3155585, "lon": 13.1314295 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 390187442,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3163860, "lon": 13.1321873 },
+         { "lat": 47.3161207, "lon": 13.1319484 },
+         { "lat": 47.3160673, "lon": 13.1318998 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 981827970,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3164743, "lon": 13.1322636 },
+         { "lat": 47.3163860, "lon": 13.1321873 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 161553656,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3240702, "lon": 13.1639646 },
+         { "lat": 47.3241719, "lon": 13.1636179 },
+         { "lat": 47.3242679, "lon": 13.1633843 },
+         { "lat": 47.3243926, "lon": 13.1631188 },
+         { "lat": 47.3245965, "lon": 13.1627331 },
+         { "lat": 47.3247549, "lon": 13.1624163 },
+         { "lat": 47.3249084, "lon": 13.1620818 },
+         { "lat": 47.3250524, "lon": 13.1617297 },
+         { "lat": 47.3251867, "lon": 13.1613705 },
+         { "lat": 47.3253258, "lon": 13.1609741 },
+         { "lat": 47.3254410, "lon": 13.1606166 },
+         { "lat": 47.3255465, "lon": 13.1602025 },
+         { "lat": 47.3256449, "lon": 13.1597707 },
+         { "lat": 47.3257409, "lon": 13.1592646 },
+         { "lat": 47.3258128, "lon": 13.1587762 },
+         { "lat": 47.3258656, "lon": 13.1583551 },
+         { "lat": 47.3259112, "lon": 13.1578879 },
+         { "lat": 47.3259448, "lon": 13.1573995 },
+         { "lat": 47.3259640, "lon": 13.1569146 },
+         { "lat": 47.3259592, "lon": 13.1564545 },
+         { "lat": 47.3259424, "lon": 13.1559944 },
+         { "lat": 47.3259208, "lon": 13.1556051 },
+         { "lat": 47.3258896, "lon": 13.1552193 },
+         { "lat": 47.3258369, "lon": 13.1547557 },
+         { "lat": 47.3255066, "lon": 13.1520906 },
+         { "lat": 47.3242056, "lon": 13.1415934 },
+         { "lat": 47.3241047, "lon": 13.1409989 },
+         { "lat": 47.3239824, "lon": 13.1404397 },
+         { "lat": 47.3238744, "lon": 13.1399937 },
+         { "lat": 47.3237657, "lon": 13.1396217 },
+         { "lat": 47.3235985, "lon": 13.1391054 },
+         { "lat": 47.3234474, "lon": 13.1386931 },
+         { "lat": 47.3232975, "lon": 13.1383383 },
+         { "lat": 47.3231307, "lon": 13.1379799 },
+         { "lat": 47.3229412, "lon": 13.1376118 },
+         { "lat": 47.3227445, "lon": 13.1372438 },
+         { "lat": 47.3225405, "lon": 13.1368898 },
+         { "lat": 47.3223558, "lon": 13.1365855 },
+         { "lat": 47.3221231, "lon": 13.1362280 },
+         { "lat": 47.3217968, "lon": 13.1358175 },
+         { "lat": 47.3213482, "lon": 13.1353326 },
+         { "lat": 47.3211274, "lon": 13.1351061 },
+         { "lat": 47.3208419, "lon": 13.1348513 },
+         { "lat": 47.3204893, "lon": 13.1345540 },
+         { "lat": 47.3201486, "lon": 13.1343133 },
+         { "lat": 47.3195512, "lon": 13.1339417 },
+         { "lat": 47.3192225, "lon": 13.1337789 },
+         { "lat": 47.3187858, "lon": 13.1335984 },
+         { "lat": 47.3184283, "lon": 13.1334604 },
+         { "lat": 47.3180564, "lon": 13.1332905 },
+         { "lat": 47.3176197, "lon": 13.1330711 },
+         { "lat": 47.3170943, "lon": 13.1327490 },
+         { "lat": 47.3164743, "lon": 13.1322636 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 390187443,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3240702, "lon": 13.1639646 },
+         { "lat": 47.3240643, "lon": 13.1639883 },
+         { "lat": 47.3240203, "lon": 13.1641657 },
+         { "lat": 47.3239761, "lon": 13.1643761 },
+         { "lat": 47.3239557, "lon": 13.1645028 }
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 1310440923,
+      "role": "to",
+      "lat": 47.3239557,
+      "lon": 13.1645028
+    },
+    {
+      "type": "node",
+      "ref": 12762215953,
+      "role": "device",
+      "lat": 47.3240304,
+      "lon": 13.1639749
+    },
+    {
+      "type": "node",
+      "ref": 12762215955,
+      "role": "device",
+      "lat": 47.3240309,
+      "lon": 13.1639620
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "80",
+    "note": "Section-Control Goldegg => Schwarzach",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19001459,
+  "timestamp": "2025-04-17T12:32:29Z",
+  "version": 1,
+  "changeset": 165069751,
+  "user": "StVeit_Maps",
+  "uid": 20093009,
+  "bounds": {
+    "minlat": 47.3155585,
+    "minlon": 13.1314295,
+    "maxlat": 47.3259640,
+    "maxlon": 13.1645949
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12762215951,
+      "role": "device",
+      "lat": 47.3159683,
+      "lon": 13.1317391
+    },
+    {
+      "type": "node",
+      "ref": 1735268339,
+      "role": "to",
+      "lat": 47.3155585,
+      "lon": 13.1314295
+    },
+    {
+      "type": "way",
+      "ref": 192504104,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3160673, "lon": 13.1318998 },
+         { "lat": 47.3159085, "lon": 13.1317530 },
+         { "lat": 47.3155585, "lon": 13.1314295 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 390187442,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3163860, "lon": 13.1321873 },
+         { "lat": 47.3161207, "lon": 13.1319484 },
+         { "lat": 47.3160673, "lon": 13.1318998 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 981827970,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3164743, "lon": 13.1322636 },
+         { "lat": 47.3163860, "lon": 13.1321873 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 161553656,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3240702, "lon": 13.1639646 },
+         { "lat": 47.3241719, "lon": 13.1636179 },
+         { "lat": 47.3242679, "lon": 13.1633843 },
+         { "lat": 47.3243926, "lon": 13.1631188 },
+         { "lat": 47.3245965, "lon": 13.1627331 },
+         { "lat": 47.3247549, "lon": 13.1624163 },
+         { "lat": 47.3249084, "lon": 13.1620818 },
+         { "lat": 47.3250524, "lon": 13.1617297 },
+         { "lat": 47.3251867, "lon": 13.1613705 },
+         { "lat": 47.3253258, "lon": 13.1609741 },
+         { "lat": 47.3254410, "lon": 13.1606166 },
+         { "lat": 47.3255465, "lon": 13.1602025 },
+         { "lat": 47.3256449, "lon": 13.1597707 },
+         { "lat": 47.3257409, "lon": 13.1592646 },
+         { "lat": 47.3258128, "lon": 13.1587762 },
+         { "lat": 47.3258656, "lon": 13.1583551 },
+         { "lat": 47.3259112, "lon": 13.1578879 },
+         { "lat": 47.3259448, "lon": 13.1573995 },
+         { "lat": 47.3259640, "lon": 13.1569146 },
+         { "lat": 47.3259592, "lon": 13.1564545 },
+         { "lat": 47.3259424, "lon": 13.1559944 },
+         { "lat": 47.3259208, "lon": 13.1556051 },
+         { "lat": 47.3258896, "lon": 13.1552193 },
+         { "lat": 47.3258369, "lon": 13.1547557 },
+         { "lat": 47.3255066, "lon": 13.1520906 },
+         { "lat": 47.3242056, "lon": 13.1415934 },
+         { "lat": 47.3241047, "lon": 13.1409989 },
+         { "lat": 47.3239824, "lon": 13.1404397 },
+         { "lat": 47.3238744, "lon": 13.1399937 },
+         { "lat": 47.3237657, "lon": 13.1396217 },
+         { "lat": 47.3235985, "lon": 13.1391054 },
+         { "lat": 47.3234474, "lon": 13.1386931 },
+         { "lat": 47.3232975, "lon": 13.1383383 },
+         { "lat": 47.3231307, "lon": 13.1379799 },
+         { "lat": 47.3229412, "lon": 13.1376118 },
+         { "lat": 47.3227445, "lon": 13.1372438 },
+         { "lat": 47.3225405, "lon": 13.1368898 },
+         { "lat": 47.3223558, "lon": 13.1365855 },
+         { "lat": 47.3221231, "lon": 13.1362280 },
+         { "lat": 47.3217968, "lon": 13.1358175 },
+         { "lat": 47.3213482, "lon": 13.1353326 },
+         { "lat": 47.3211274, "lon": 13.1351061 },
+         { "lat": 47.3208419, "lon": 13.1348513 },
+         { "lat": 47.3204893, "lon": 13.1345540 },
+         { "lat": 47.3201486, "lon": 13.1343133 },
+         { "lat": 47.3195512, "lon": 13.1339417 },
+         { "lat": 47.3192225, "lon": 13.1337789 },
+         { "lat": 47.3187858, "lon": 13.1335984 },
+         { "lat": 47.3184283, "lon": 13.1334604 },
+         { "lat": 47.3180564, "lon": 13.1332905 },
+         { "lat": 47.3176197, "lon": 13.1330711 },
+         { "lat": 47.3170943, "lon": 13.1327490 },
+         { "lat": 47.3164743, "lon": 13.1322636 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 390187443,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.3240702, "lon": 13.1639646 },
+         { "lat": 47.3240643, "lon": 13.1639883 },
+         { "lat": 47.3240203, "lon": 13.1641657 },
+         { "lat": 47.3239761, "lon": 13.1643761 },
+         { "lat": 47.3239557, "lon": 13.1645028 }
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 1310440923,
+      "role": "from",
+      "lat": 47.3239557,
+      "lon": 13.1645028
+    },
+    {
+      "type": "node",
+      "ref": 12762215954,
+      "role": "device",
+      "lat": 47.3240047,
+      "lon": 13.1645949
+    },
+    {
+      "type": "node",
+      "ref": 12762215956,
+      "role": "device",
+      "lat": 47.3238364,
+      "lon": 13.1645903
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "80",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20285904,
+  "timestamp": "2026-03-04T11:40:48Z",
+  "version": 1,
+  "changeset": 179345284,
+  "user": "mcliquid",
+  "uid": 1213571,
+  "bounds": {
+    "minlat": 47.4881589,
+    "minlon": 9.7458285,
+    "maxlat": 47.5392063,
+    "maxlon": 9.7690614
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 281902104,
+      "role": "from",
+      "lat": 47.5392063,
+      "lon": 9.7567760
+    },
+    {
+      "type": "node",
+      "ref": 13617524122,
+      "role": "device",
+      "lat": 47.5387866,
+      "lon": 9.7577760
+    },
+    {
+      "type": "way",
+      "ref": 105155166,
+      "role": "section",
+      "geometry": [
+         { "lat": 47.5392063, "lon": 9.7567760 },
+         { "lat": 47.5390002, "lon": 9.7573267 },
+         { "lat": 47.5388496, "lon": 9.7577092 },
+         { "lat": 47.5385914, "lon": 9.7583245 },
+         { "lat": 47.5383824, "lon": 9.7588001 },
+         { "lat": 47.5381660, "lon": 9.7592758 },
+         { "lat": 47.5379746, "lon": 9.7596835 },
+         { "lat": 47.5377832, "lon": 9.7600726 },
+         { "lat": 47.5375522, "lon": 9.7605397 },
+         { "lat": 47.5373150, "lon": 9.7609780 },
+         { "lat": 47.5370339, "lon": 9.7614569 },
+         { "lat": 47.5366853, "lon": 9.7620342 },
+         { "lat": 47.5364717, "lon": 9.7623676 },
+         { "lat": 47.5361226, "lon": 9.7628961 },
+         { "lat": 47.5359106, "lon": 9.7631959 },
+         { "lat": 47.5356986, "lon": 9.7634876 },
+         { "lat": 47.5354680, "lon": 9.7637885 },
+         { "lat": 47.5352320, "lon": 9.7640812 },
+         { "lat": 47.5349534, "lon": 9.7644206 },
+         { "lat": 47.5346775, "lon": 9.7647276 },
+         { "lat": 47.5343482, "lon": 9.7650792 },
+         { "lat": 47.5339680, "lon": 9.7654756 },
+         { "lat": 47.5337822, "lon": 9.7656503 },
+         { "lat": 47.5334698, "lon": 9.7659371 },
+         { "lat": 47.5332248, "lon": 9.7661546 },
+         { "lat": 47.5330183, "lon": 9.7663314 },
+         { "lat": 47.5327445, "lon": 9.7665550 },
+         { "lat": 47.5325170, "lon": 9.7667278 },
+         { "lat": 47.5323060, "lon": 9.7668843 },
+         { "lat": 47.5321125, "lon": 9.7670266 },
+         { "lat": 47.5318551, "lon": 9.7671994 },
+         { "lat": 47.5315947, "lon": 9.7673630 },
+         { "lat": 47.5313480, "lon": 9.7675145 },
+         { "lat": 47.5310886, "lon": 9.7676608 },
+         { "lat": 47.5306288, "lon": 9.7679047 },
+         { "lat": 47.5303788, "lon": 9.7680235 },
+         { "lat": 47.5299467, "lon": 9.7682178 },
+         { "lat": 47.5296214, "lon": 9.7683580 },
+         { "lat": 47.5292989, "lon": 9.7684780 },
+         { "lat": 47.5290196, "lon": 9.7685705 },
+         { "lat": 47.5287403, "lon": 9.7686508 },
+         { "lat": 47.5284191, "lon": 9.7687402 },
+         { "lat": 47.5279853, "lon": 9.7688317 },
+         { "lat": 47.5275269, "lon": 9.7689242 },
+         { "lat": 47.5270575, "lon": 9.7689923 },
+         { "lat": 47.5265563, "lon": 9.7690397 },
+         { "lat": 47.5257686, "lon": 9.7690614 },
+         { "lat": 47.5248833, "lon": 9.7690432 },
+         { "lat": 47.5240295, "lon": 9.7689845 },
+         { "lat": 47.5230696, "lon": 9.7689118 },
+         { "lat": 47.5194065, "lon": 9.7686345 },
+         { "lat": 47.5153967, "lon": 9.7683308 },
+         { "lat": 47.5117325, "lon": 9.7680534 },
+         { "lat": 47.5077155, "lon": 9.7677492 },
+         { "lat": 47.5067091, "lon": 9.7676730 },
+         { "lat": 47.5056559, "lon": 9.7675754 },
+         { "lat": 47.5049830, "lon": 9.7674799 },
+         { "lat": 47.5044200, "lon": 9.7673884 },
+         { "lat": 47.5041073, "lon": 9.7673204 },
+         { "lat": 47.5038666, "lon": 9.7672685 },
+         { "lat": 47.5033764, "lon": 9.7671526 },
+         { "lat": 47.5030551, "lon": 9.7670642 },
+         { "lat": 47.5027172, "lon": 9.7669595 },
+         { "lat": 47.5023667, "lon": 9.7668228 },
+         { "lat": 47.5020107, "lon": 9.7666699 },
+         { "lat": 47.5016447, "lon": 9.7664940 },
+         { "lat": 47.5013461, "lon": 9.7663456 },
+         { "lat": 47.5010511, "lon": 9.7661901 },
+         { "lat": 47.5007507, "lon": 9.7660224 },
+         { "lat": 47.5004210, "lon": 9.7658193 },
+         { "lat": 47.5001205, "lon": 9.7656156 },
+         { "lat": 47.4998417, "lon": 9.7654214 },
+         { "lat": 47.4995255, "lon": 9.7651843 },
+         { "lat": 47.4992440, "lon": 9.7649571 },
+         { "lat": 47.4989872, "lon": 9.7647380 },
+         { "lat": 47.4986515, "lon": 9.7644393 },
+         { "lat": 47.4983216, "lon": 9.7641314 },
+         { "lat": 47.4980547, "lon": 9.7638566 },
+         { "lat": 47.4978099, "lon": 9.7635899 },
+         { "lat": 47.4975305, "lon": 9.7632855 },
+         { "lat": 47.4973663, "lon": 9.7631015 },
+         { "lat": 47.4971704, "lon": 9.7628719 },
+         { "lat": 47.4969718, "lon": 9.7626179 },
+         { "lat": 47.4966894, "lon": 9.7622379 },
+         { "lat": 47.4964564, "lon": 9.7619067 },
+         { "lat": 47.4961554, "lon": 9.7614690 },
+         { "lat": 47.4959211, "lon": 9.7611079 },
+         { "lat": 47.4956456, "lon": 9.7606573 },
+         { "lat": 47.4954522, "lon": 9.7603263 },
+         { "lat": 47.4952622, "lon": 9.7599900 },
+         { "lat": 47.4950721, "lon": 9.7596375 },
+         { "lat": 47.4948724, "lon": 9.7592465 },
+         { "lat": 47.4947171, "lon": 9.7589321 },
+         { "lat": 47.4945215, "lon": 9.7585268 },
+         { "lat": 47.4943349, "lon": 9.7581232 },
+         { "lat": 47.4941484, "lon": 9.7577115 },
+         { "lat": 47.4939744, "lon": 9.7573147 },
+         { "lat": 47.4937918, "lon": 9.7568799 },
+         { "lat": 47.4929800, "lon": 9.7548813 },
+         { "lat": 47.4919990, "lon": 9.7524815 },
+         { "lat": 47.4916341, "lon": 9.7516395 },
+         { "lat": 47.4914258, "lon": 9.7511708 },
+         { "lat": 47.4911555, "lon": 9.7505969 },
+         { "lat": 47.4909126, "lon": 9.7501124 },
+         { "lat": 47.4908068, "lon": 9.7499068 },
+         { "lat": 47.4906847, "lon": 9.7496718 },
+         { "lat": 47.4904457, "lon": 9.7492238 },
+         { "lat": 47.4901928, "lon": 9.7487771 },
+         { "lat": 47.4899398, "lon": 9.7483467 },
+         { "lat": 47.4897114, "lon": 9.7479819 },
+         { "lat": 47.4895058, "lon": 9.7476695 },
+         { "lat": 47.4893002, "lon": 9.7473734 },
+         { "lat": 47.4890256, "lon": 9.7469885 },
+         { "lat": 47.4887317, "lon": 9.7465814 },
+         { "lat": 47.4885370, "lon": 9.7463209 },
+         { "lat": 47.4883274, "lon": 9.7460475 },
+         { "lat": 47.4881589, "lon": 9.7458285 }
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 13617524121,
+      "role": "device",
+      "lat": 47.4882936,
+      "lon": 9.7458960
+    },
+    {
+      "type": "node",
+      "ref": 9902328726,
+      "role": "to",
+      "lat": 47.4881589,
+      "lon": 9.7458285
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "100",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21048139,
+  "timestamp": "2026-06-30T13:45:34Z",
+  "version": 2,
+  "changeset": 184855688,
+  "user": "Alex_Kosinus",
+  "uid": 24266040,
+  "bounds": {
+    "minlat": 48.1537243,
+    "minlon": 16.4182592,
+    "maxlat": 48.1912155,
+    "maxlon": 16.4802195
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13977918388,
+      "role": "device",
+      "lat": 48.1911412,
+      "lon": 16.4182863
+    },
+    {
+      "type": "node",
+      "ref": 13977918387,
+      "role": "device",
+      "lat": 48.1911503,
+      "lon": 16.4182951
+    },
+    {
+      "type": "node",
+      "ref": 13977918389,
+      "role": "from",
+      "lat": 48.1911038,
+      "lon": 16.4182592
+    },
+    {
+      "type": "node",
+      "ref": 13977918390,
+      "role": "from",
+      "lat": 48.1911859,
+      "lon": 16.4183477
+    },
+    {
+      "type": "node",
+      "ref": 13977918391,
+      "role": "from",
+      "lat": 48.1912155,
+      "lon": 16.4183778
+    },
+    {
+      "type": "node",
+      "ref": 13977918392,
+      "role": "device",
+      "lat": 48.1537243,
+      "lon": 16.4801342
+    },
+    {
+      "type": "node",
+      "ref": 13977918393,
+      "role": "to",
+      "lat": 48.1537882,
+      "lon": 16.4802195
+    }
+  ],
+  "tags": {
+    "enforcement": "average_speed",
+    "maxspeed": "60",
+    "name": "Section Control Construction A4 Eastbound",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "way",
+  "id": 33581506,
+  "nodes": [
+    1799459401,
+    6376286225,
+    6376286224,
+    383735102
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 41763973,
+  "nodes": [
+    4916645047,
+    1799463953,
+    287091341
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 44572220,
+  "nodes": [
+    11646834185,
+    13885849,
+    11646834188,
+    1338914188,
+    11646834189,
+    31387661,
+    11646834191,
+    1667691648
+  ],
+  "tags": {
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "2",
+    "lit": "no",
+    "maxspeed": "60",
+    "maxspeed:variable": "obstruction",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60 ab Parkplatz Nösslach bis Brenner See",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 44572234,
+  "nodes": [
+    566115018,
+    8156281584,
+    1667691660,
+    14602317,
+    14602318,
+    8156281586,
+    1385508590,
+    7247208826,
+    14602319,
+    1667691669,
+    14602320,
+    14602321,
+    1667691673,
+    1339548201,
+    7247208828,
+    1667691676,
+    14602322,
+    14602323,
+    7247208830,
+    14602327,
+    1667691699,
+    14602328,
+    14602330,
+    7247208831,
+    1667691644
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "no",
+    "maxspeed": "60",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60, später nur einspurig",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 44572235,
+  "nodes": [
+    1667691648,
+    7247208832,
+    13885666,
+    14602325,
+    1667691683,
+    13886152,
+    7247208829,
+    13885964,
+    13885838,
+    1667691675,
+    7247208827,
+    1339548199,
+    1667691672,
+    13885671,
+    14602315,
+    1667691668,
+    13886170,
+    7247208825,
+    1385508583,
+    8156281587,
+    13885980,
+    13885793,
+    1667691662,
+    8156281585,
+    1667691655
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "no",
+    "maxspeed": "60",
+    "maxspeed:variable": "obstruction",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60 ab Parkplatz Nösslach bis Brenner See",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 105155166,
+  "nodes": [
+    281902104,
+    11705322259,
+    6204357064,
+    11705322258,
+    822806240,
+    11705322255,
+    11705322260,
+    57933713,
+    11705322261,
+    11705322267,
+    11705322252,
+    11705322251,
+    57933701,
+    11705322250,
+    11705322270,
+    11705322249,
+    11705322269,
+    822806243,
+    11705322244,
+    11705322243,
+    11705322242,
+    11705322239,
+    8459258538,
+    11705322238,
+    11705322273,
+    276622569,
+    11705322277,
+    11705322278,
+    11705322234,
+    8459258535,
+    11705322280,
+    11705322281,
+    11705322279,
+    11705322229,
+    11705322228,
+    822806246,
+    11705322227,
+    8459258533,
+    11705322288,
+    11705322289,
+    11705322287,
+    11705322220,
+    11705322219,
+    11705322291,
+    11705322218,
+    57933703,
+    11705322212,
+    1801445112,
+    11705322214,
+    57933706,
+    8459258531,
+    8459258530,
+    8459258528,
+    11705322327,
+    11705322208,
+    8459258525,
+    11705322206,
+    11705322203,
+    276622589,
+    11705322204,
+    11705322202,
+    11705322292,
+    822806257,
+    11705322294,
+    11705322293,
+    276622579,
+    11705322297,
+    11705322298,
+    11705322197,
+    822806259,
+    11705322299,
+    11705322193,
+    11705322190,
+    822806260,
+    11705322189,
+    11705322188,
+    11705322183,
+    11705322300,
+    11705322182,
+    57933707,
+    11705322181,
+    11705322301,
+    8459258523,
+    11705322302,
+    11705322176,
+    1801445127,
+    11705322303,
+    11705322172,
+    11705322305,
+    11705322306,
+    11705322171,
+    1801445128,
+    11705322329,
+    11705291466,
+    11705322310,
+    11705322309,
+    11705322330,
+    11705291463,
+    276622572,
+    8459258522,
+    11705291459,
+    11705291458,
+    11705322314,
+    11705291457,
+    1801445130,
+    11705291456,
+    11705291451,
+    1801445129,
+    11705322312,
+    11705291450,
+    11705322311,
+    57933711,
+    11705322328,
+    11705291444,
+    11705291445,
+    11705291446,
+    9902328726
+  ],
+  "tags": {
+    "hazmat": "no",
+    "highway": "motorway",
+    "int_ref": "E 43",
+    "lanes": "2",
+    "layer": "-3",
+    "length": "6745",
+    "lit": "24/7",
+    "maxheight": "4",
+    "maxspeed": "100",
+    "maxspeed:bus:conditional": "90 @ (22:00-05:00)",
+    "maxspeed:hgv:conditional": "60 @ (22:00-05:00 AND weight>7.5)",
+    "maxspeed:variable": "obstruction",
+    "name": "Pfändertunnel",
+    "note:toll": "https://www.asfinag.at/maut-vignette/vignette/",
+    "oneway": "yes",
+    "ref": "A14",
+    "smoothness": "excellent",
+    "source:length": "sign",
+    "start_date": "2012-06-26",
+    "surface": "asphalt",
+    "toll": "no",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 154201268,
+  "nodes": [
+    1667691644,
+    11646834192,
+    31387660,
+    11646834190,
+    1338914189,
+    11646834187,
+    14602331,
+    11586609211
+  ],
+  "tags": {
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "2",
+    "lit": "no",
+    "maxspeed": "60",
+    "maxspeed:variable": "obstruction",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 159160021,
+  "nodes": [
+    1712605495,
+    1385508618,
+    12198655391,
+    14602306,
+    6202607777
+  ],
+  "tags": {
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "3",
+    "lit": "no",
+    "maxspeed": "60",
+    "maxspeed:variable": "obstruction",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60, später nur einspurig",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 159160023,
+  "nodes": [
+    1667691655,
+    8155458447,
+    4172143735,
+    8155458448,
+    7247208823,
+    14602308,
+    13885725,
+    8156281579,
+    1712605495
+  ],
+  "tags": {
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "2",
+    "lit": "no",
+    "maxspeed": "60",
+    "maxspeed:variable": "obstruction",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60, später nur einspurig",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 159160026,
+  "nodes": [
+    14602309,
+    14602310,
+    8156281580,
+    14602311,
+    7247208824,
+    8155458449,
+    1385508606,
+    1667691658,
+    14602313,
+    566115018
+  ],
+  "tags": {
+    "highway": "motorway",
+    "int_ref": "E 45",
+    "lanes": "2",
+    "lit": "no",
+    "maxspeed": "60",
+    "name": "Brenner Autobahn",
+    "name:de": "Brenner Autobahn",
+    "name:fr": "Autoroute du Brenner",
+    "note": "Brückenbaustelle Luegbrücke bis ca. 2030; bis dahin vorerst Tempo 60, später nur einspurig",
+    "oneway": "yes",
+    "overtaking:hgv:conditional": "no @ (weight>7.5)",
+    "ref": "A13",
+    "surface": "asphalt",
+    "toll": "yes",
+    "toll:special": "A13 Innsbruck-Brenner"
+  }
+},
+{
+  "type": "way",
+  "id": 161553656,
+  "nodes": [
+    243676732,
+    11708865515,
+    11708865514,
+    7294933902,
+    11708865513,
+    501572886,
+    11708865512,
+    11708865511,
+    243676730,
+    11708865510,
+    11708865509,
+    11708865508,
+    2091548829,
+    11708865507,
+    11708865506,
+    243676729,
+    11708865505,
+    11708865504,
+    1246660772,
+    11708865503,
+    11708865502,
+    11708865501,
+    11708865500,
+    2091548831,
+    2091548830,
+    2091548826,
+    11708865499,
+    2091548822,
+    11708865498,
+    2091548814,
+    11708865497,
+    243676727,
+    11708865496,
+    11708865495,
+    1246660760,
+    11708865494,
+    11708865493,
+    243676726,
+    11708865492,
+    11708865491,
+    1246660771,
+    11708865490,
+    243676725,
+    11708865489,
+    2091548794,
+    2091548793,
+    11708865488,
+    2091548792,
+    243676723,
+    2091548790,
+    1246660776,
+    501572139,
+    9080644145
+  ],
+  "tags": {
+    "bicycle": "no",
+    "construction_date": "1999",
+    "foot": "no",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "-1",
+    "maxheight": "default",
+    "maxheight:signed": "no",
+    "maxspeed": "80",
+    "motorroad": "yes",
+    "name": "Schönbergtunnel",
+    "overtaking": "no",
+    "ref": "B311",
+    "source": "survey",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "wikidata": "Q20850866",
+    "wikipedia": "de:Schönbergtunnel"
+  }
+},
+{
+  "type": "way",
+  "id": 192504104,
+  "nodes": [
+    1735268364,
+    12762215946,
+    1735268339
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "maxspeed": "80",
+    "motorroad": "no",
+    "motorroad:backward": "no",
+    "motorroad:forward": "yes",
+    "name": "Pinzgauer Straße",
+    "overtaking": "no",
+    "ref": "B311",
+    "shoulder": "no",
+    "smoothness": "excellent",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 272404110,
+  "nodes": [
+    383729428,
+    4916645048,
+    4916645049,
+    4916645050,
+    390510346
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 272404112,
+  "nodes": [
+    1476297852,
+    9164188597,
+    4916645098,
+    383729414,
+    4916645097,
+    383734396,
+    4916645096,
+    1476297945,
+    4916645095,
+    1476297887,
+    4916645094,
+    4916645093,
+    383729424,
+    4916645092,
+    383729421,
+    4916645091,
+    1476297751,
+    4916645053,
+    383734401,
+    6063406039,
+    4916645052,
+    4916645051,
+    4916645054,
+    1476297716,
+    4916645055,
+    4916645056,
+    390510345
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 272404116,
+  "nodes": [
+    1476297957,
+    383729435,
+    4916645024,
+    390510352,
+    4916645025,
+    390510353,
+    4916645026,
+    4916645027,
+    1476297895,
+    4916645028,
+    383734406,
+    4916645029,
+    383729439,
+    5926396562,
+    4916645030,
+    390510354,
+    4916645031,
+    383734408,
+    4916645032,
+    4916645033,
+    390510994,
+    6063405616,
+    4916645034,
+    4916645035,
+    383729441,
+    383734409
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 390187442,
+  "nodes": [
+    1735268348,
+    1735268365,
+    1735268364
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "layer": "-1",
+    "length": "2988",
+    "maxheight": "default",
+    "maxheight:signed": "no",
+    "maxspeed": "80",
+    "motorroad:backward": "no",
+    "motorroad:forward": "yes",
+    "name": "Schönbergtunnel",
+    "overtaking": "no",
+    "ref": "B311",
+    "shoulder": "no",
+    "smoothness": "excellent",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "turn:lanes:backward": "through|right",
+    "wikidata": "Q20850866",
+    "wikipedia": "de:Schönbergtunnel"
+  }
+},
+{
+  "type": "way",
+  "id": 390187443,
+  "nodes": [
+    243676732,
+    12762215952,
+    1310440961,
+    501572884,
+    1310440923
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "motorroad": "yes",
+    "name": "Pinzgauer Straße",
+    "ref": "B311",
+    "smoothness": "good",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 461233617,
+  "nodes": [
+    383735102,
+    383735103
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 461233618,
+  "nodes": [
+    1799459429,
+    386087251
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 461233619,
+  "nodes": [
+    287091341,
+    1799459429
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671332,
+  "nodes": [
+    1805107811,
+    383735108,
+    1798766902
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671333,
+  "nodes": [
+    4916643504,
+    4916643503,
+    383735106,
+    4916643505,
+    383735107,
+    1805107811
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671335,
+  "nodes": [
+    383735103,
+    4916643500,
+    4916643501,
+    383735104,
+    4916643502,
+    383735105,
+    4916643504
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:backward": "merge_to_right|none"
+  }
+},
+{
+  "type": "way",
+  "id": 500671336,
+  "nodes": [
+    383734409,
+    4916645036,
+    6063383581,
+    390510995,
+    4916645037,
+    6063405606,
+    383729444,
+    4916645038,
+    390510996,
+    4916645040,
+    4916645039,
+    4916645041,
+    4916645042,
+    383729448,
+    4916645043,
+    390510997,
+    4916645044,
+    390510998,
+    4916645045,
+    383729455,
+    431614324,
+    2346762290,
+    431614341,
+    1180890714
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671337,
+  "nodes": [
+    390510349,
+    4916643516,
+    383729430,
+    4916643517,
+    390510350,
+    4916643518,
+    383734404,
+    4916643519,
+    1476297679,
+    383729432,
+    4916643520,
+    1476297831,
+    6063405646,
+    4916645021,
+    1476297725,
+    4916645022,
+    390510351,
+    4916645023,
+    6063405632,
+    1476298017,
+    1476297957
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671338,
+  "nodes": [
+    390510346,
+    4916643512,
+    4916643513,
+    1476297947,
+    390510347,
+    4916643514,
+    390510348,
+    4916643515,
+    1476297950,
+    390510349
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671339,
+  "nodes": [
+    1180890714,
+    4916645046,
+    383729453,
+    1180890679
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671341,
+  "nodes": [
+    1180890679,
+    6063602308,
+    383729450,
+    514568389
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:forward": "merge_to_right|none"
+  }
+},
+{
+  "type": "way",
+  "id": 500671342,
+  "nodes": [
+    514568389,
+    4916645047
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671343,
+  "nodes": [
+    390510345,
+    383729426,
+    4916645057,
+    1476297806
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671344,
+  "nodes": [
+    1476297806,
+    4916645058,
+    4916645059,
+    1476297601,
+    383729428
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671345,
+  "nodes": [
+    1476297769,
+    1476297852
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671346,
+  "nodes": [
+    383729419,
+    1476297793,
+    4916645100,
+    6152126808,
+    1476298030,
+    1476297769
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "motorroad": "no",
+    "note": "ist highway=primary, kein highway=trunk - da es keine Autostraße ist. nur Straße mit Fahrradverbot. siehe https://www.openstreetmap.org/note/313118",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 500671347,
+  "nodes": [
+    2346762288,
+    383729419
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "motorroad": "no",
+    "note": "ist highway=primary, kein highway=trunk - da es keine Autostraße ist. nur Straße mit Fahrradverbot. siehe https://www.openstreetmap.org/note/313118",
+    "ref": "B37",
+    "source": "GPS",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:backward": "merge_to_right|none"
+  }
+},
+{
+  "type": "way",
+  "id": 815848932,
+  "nodes": [
+    386087251,
+    1799459401
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "loc_name": "Gföhler Berg",
+    "maxspeed": "100",
+    "ref": "B37",
+    "source:maxspeed": "AT:rural",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 981827970,
+  "nodes": [
+    9080644145,
+    1735268348
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "-1",
+    "maxheight": "default",
+    "maxheight:signed": "no",
+    "maxspeed": "80",
+    "motorroad:backward": "no",
+    "motorroad:forward": "yes",
+    "name": "Schönbergtunnel",
+    "overtaking": "no",
+    "ref": "B311",
+    "shoulder": "no",
+    "smoothness": "excellent",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "wikidata": "Q20850866",
+    "wikipedia": "de:Schönbergtunnel"
+  }
+},
+{
+  "type": "node",
+  "id": 13885666
+},
+{
+  "type": "node",
+  "id": 13885671
+},
+{
+  "type": "node",
+  "id": 13885725
+},
+{
+  "type": "node",
+  "id": 13885793
+},
+{
+  "type": "node",
+  "id": 13885838
+},
+{
+  "type": "node",
+  "id": 13885849
+},
+{
+  "type": "node",
+  "id": 13885964
+},
+{
+  "type": "node",
+  "id": 13885980
+},
+{
+  "type": "node",
+  "id": 13886152
+},
+{
+  "type": "node",
+  "id": 13886170
+},
+{
+  "type": "node",
+  "id": 14602306
+},
+{
+  "type": "node",
+  "id": 14602308
+},
+{
+  "type": "node",
+  "id": 14602309
+},
+{
+  "type": "node",
+  "id": 14602310
+},
+{
+  "type": "node",
+  "id": 14602311
+},
+{
+  "type": "node",
+  "id": 14602313
+},
+{
+  "type": "node",
+  "id": 14602315
+},
+{
+  "type": "node",
+  "id": 14602317
+},
+{
+  "type": "node",
+  "id": 14602318
+},
+{
+  "type": "node",
+  "id": 14602319
+},
+{
+  "type": "node",
+  "id": 14602320
+},
+{
+  "type": "node",
+  "id": 14602321
+},
+{
+  "type": "node",
+  "id": 14602322
+},
+{
+  "type": "node",
+  "id": 14602323
+},
+{
+  "type": "node",
+  "id": 14602325
+},
+{
+  "type": "node",
+  "id": 14602327
+},
+{
+  "type": "node",
+  "id": 14602328
+},
+{
+  "type": "node",
+  "id": 14602330
+},
+{
+  "type": "node",
+  "id": 14602331
+},
+{
+  "type": "node",
+  "id": 31387660
+},
+{
+  "type": "node",
+  "id": 31387661
+},
+{
+  "type": "node",
+  "id": 57933701
+},
+{
+  "type": "node",
+  "id": 57933703
+},
+{
+  "type": "node",
+  "id": 57933706
+},
+{
+  "type": "node",
+  "id": 57933707
+},
+{
+  "type": "node",
+  "id": 57933711
+},
+{
+  "type": "node",
+  "id": 57933713
+},
+{
+  "type": "node",
+  "id": 243676723
+},
+{
+  "type": "node",
+  "id": 243676725
+},
+{
+  "type": "node",
+  "id": 243676726
+},
+{
+  "type": "node",
+  "id": 243676727
+},
+{
+  "type": "node",
+  "id": 243676729
+},
+{
+  "type": "node",
+  "id": 243676730
+},
+{
+  "type": "node",
+  "id": 243676732
+},
+{
+  "type": "node",
+  "id": 276622569
+},
+{
+  "type": "node",
+  "id": 276622572
+},
+{
+  "type": "node",
+  "id": 276622579
+},
+{
+  "type": "node",
+  "id": 276622589
+},
+{
+  "type": "node",
+  "id": 281902104
+},
+{
+  "type": "node",
+  "id": 287091341
+},
+{
+  "type": "node",
+  "id": 383729414
+},
+{
+  "type": "node",
+  "id": 383729419
+},
+{
+  "type": "node",
+  "id": 383729421
+},
+{
+  "type": "node",
+  "id": 383729424
+},
+{
+  "type": "node",
+  "id": 383729426
+},
+{
+  "type": "node",
+  "id": 383729428
+},
+{
+  "type": "node",
+  "id": 383729430
+},
+{
+  "type": "node",
+  "id": 383729432
+},
+{
+  "type": "node",
+  "id": 383729435
+},
+{
+  "type": "node",
+  "id": 383729439
+},
+{
+  "type": "node",
+  "id": 383729441
+},
+{
+  "type": "node",
+  "id": 383729444
+},
+{
+  "type": "node",
+  "id": 383729448
+},
+{
+  "type": "node",
+  "id": 383729450
+},
+{
+  "type": "node",
+  "id": 383729453
+},
+{
+  "type": "node",
+  "id": 383729455
+},
+{
+  "type": "node",
+  "id": 383734396
+},
+{
+  "type": "node",
+  "id": 383734401
+},
+{
+  "type": "node",
+  "id": 383734404
+},
+{
+  "type": "node",
+  "id": 383734406
+},
+{
+  "type": "node",
+  "id": 383734408
+},
+{
+  "type": "node",
+  "id": 383734409
+},
+{
+  "type": "node",
+  "id": 383735102
+},
+{
+  "type": "node",
+  "id": 383735103
+},
+{
+  "type": "node",
+  "id": 383735104
+},
+{
+  "type": "node",
+  "id": 383735105
+},
+{
+  "type": "node",
+  "id": 383735106
+},
+{
+  "type": "node",
+  "id": 383735107
+},
+{
+  "type": "node",
+  "id": 383735108
+},
+{
+  "type": "node",
+  "id": 386087251
+},
+{
+  "type": "node",
+  "id": 390510345
+},
+{
+  "type": "node",
+  "id": 390510346
+},
+{
+  "type": "node",
+  "id": 390510347
+},
+{
+  "type": "node",
+  "id": 390510348
+},
+{
+  "type": "node",
+  "id": 390510349
+},
+{
+  "type": "node",
+  "id": 390510350
+},
+{
+  "type": "node",
+  "id": 390510351
+},
+{
+  "type": "node",
+  "id": 390510352
+},
+{
+  "type": "node",
+  "id": 390510353
+},
+{
+  "type": "node",
+  "id": 390510354
+},
+{
+  "type": "node",
+  "id": 390510994
+},
+{
+  "type": "node",
+  "id": 390510995
+},
+{
+  "type": "node",
+  "id": 390510996
+},
+{
+  "type": "node",
+  "id": 390510997
+},
+{
+  "type": "node",
+  "id": 390510998
+},
+{
+  "type": "node",
+  "id": 431614324
+},
+{
+  "type": "node",
+  "id": 431614341
+},
+{
+  "type": "node",
+  "id": 501572139
+},
+{
+  "type": "node",
+  "id": 501572884
+},
+{
+  "type": "node",
+  "id": 501572886
+},
+{
+  "type": "node",
+  "id": 514568389
+},
+{
+  "type": "node",
+  "id": 566115018
+},
+{
+  "type": "node",
+  "id": 822806240
+},
+{
+  "type": "node",
+  "id": 822806243
+},
+{
+  "type": "node",
+  "id": 822806246
+},
+{
+  "type": "node",
+  "id": 822806257
+},
+{
+  "type": "node",
+  "id": 822806259
+},
+{
+  "type": "node",
+  "id": 822806260
+},
+{
+  "type": "node",
+  "id": 1180890679
+},
+{
+  "type": "node",
+  "id": 1180890714
+},
+{
+  "type": "node",
+  "id": 1246660760
+},
+{
+  "type": "node",
+  "id": 1246660771
+},
+{
+  "type": "node",
+  "id": 1246660772
+},
+{
+  "type": "node",
+  "id": 1246660776
+},
+{
+  "type": "node",
+  "id": 1310440923
+},
+{
+  "type": "node",
+  "id": 1310440961
+},
+{
+  "type": "node",
+  "id": 1338914188
+},
+{
+  "type": "node",
+  "id": 1338914189
+},
+{
+  "type": "node",
+  "id": 1339548199
+},
+{
+  "type": "node",
+  "id": 1339548201
+},
+{
+  "type": "node",
+  "id": 1385508583
+},
+{
+  "type": "node",
+  "id": 1385508590
+},
+{
+  "type": "node",
+  "id": 1385508606
+},
+{
+  "type": "node",
+  "id": 1385508618
+},
+{
+  "type": "node",
+  "id": 1476297601
+},
+{
+  "type": "node",
+  "id": 1476297679
+},
+{
+  "type": "node",
+  "id": 1476297716
+},
+{
+  "type": "node",
+  "id": 1476297725
+},
+{
+  "type": "node",
+  "id": 1476297751
+},
+{
+  "type": "node",
+  "id": 1476297769
+},
+{
+  "type": "node",
+  "id": 1476297793
+},
+{
+  "type": "node",
+  "id": 1476297806
+},
+{
+  "type": "node",
+  "id": 1476297831
+},
+{
+  "type": "node",
+  "id": 1476297852
+},
+{
+  "type": "node",
+  "id": 1476297887
+},
+{
+  "type": "node",
+  "id": 1476297895
+},
+{
+  "type": "node",
+  "id": 1476297945
+},
+{
+  "type": "node",
+  "id": 1476297947
+},
+{
+  "type": "node",
+  "id": 1476297950
+},
+{
+  "type": "node",
+  "id": 1476297957
+},
+{
+  "type": "node",
+  "id": 1476298017
+},
+{
+  "type": "node",
+  "id": 1476298030
+},
+{
+  "type": "node",
+  "id": 1667691644
+},
+{
+  "type": "node",
+  "id": 1667691648
+},
+{
+  "type": "node",
+  "id": 1667691655
+},
+{
+  "type": "node",
+  "id": 1667691658
+},
+{
+  "type": "node",
+  "id": 1667691660
+},
+{
+  "type": "node",
+  "id": 1667691662
+},
+{
+  "type": "node",
+  "id": 1667691668
+},
+{
+  "type": "node",
+  "id": 1667691669
+},
+{
+  "type": "node",
+  "id": 1667691672
+},
+{
+  "type": "node",
+  "id": 1667691673
+},
+{
+  "type": "node",
+  "id": 1667691675
+},
+{
+  "type": "node",
+  "id": 1667691676
+},
+{
+  "type": "node",
+  "id": 1667691683
+},
+{
+  "type": "node",
+  "id": 1667691699
+},
+{
+  "type": "node",
+  "id": 1712605495
+},
+{
+  "type": "node",
+  "id": 1735268339
+},
+{
+  "type": "node",
+  "id": 1735268348
+},
+{
+  "type": "node",
+  "id": 1735268364
+},
+{
+  "type": "node",
+  "id": 1735268365
+},
+{
+  "type": "node",
+  "id": 1798766902
+},
+{
+  "type": "node",
+  "id": 1799459401
+},
+{
+  "type": "node",
+  "id": 1799459429
+},
+{
+  "type": "node",
+  "id": 1799463953
+},
+{
+  "type": "node",
+  "id": 1801445112
+},
+{
+  "type": "node",
+  "id": 1801445127
+},
+{
+  "type": "node",
+  "id": 1801445128
+},
+{
+  "type": "node",
+  "id": 1801445129
+},
+{
+  "type": "node",
+  "id": 1801445130
+},
+{
+  "type": "node",
+  "id": 1805107811
+},
+{
+  "type": "node",
+  "id": 2091548790
+},
+{
+  "type": "node",
+  "id": 2091548792
+},
+{
+  "type": "node",
+  "id": 2091548793
+},
+{
+  "type": "node",
+  "id": 2091548794
+},
+{
+  "type": "node",
+  "id": 2091548814
+},
+{
+  "type": "node",
+  "id": 2091548822
+},
+{
+  "type": "node",
+  "id": 2091548826
+},
+{
+  "type": "node",
+  "id": 2091548829
+},
+{
+  "type": "node",
+  "id": 2091548830
+},
+{
+  "type": "node",
+  "id": 2091548831
+},
+{
+  "type": "node",
+  "id": 2346762288
+},
+{
+  "type": "node",
+  "id": 2346762290
+},
+{
+  "type": "node",
+  "id": 4172143735
+},
+{
+  "type": "node",
+  "id": 4916643500
+},
+{
+  "type": "node",
+  "id": 4916643501
+},
+{
+  "type": "node",
+  "id": 4916643502
+},
+{
+  "type": "node",
+  "id": 4916643503
+},
+{
+  "type": "node",
+  "id": 4916643504
+},
+{
+  "type": "node",
+  "id": 4916643505
+},
+{
+  "type": "node",
+  "id": 4916643512
+},
+{
+  "type": "node",
+  "id": 4916643513
+},
+{
+  "type": "node",
+  "id": 4916643514
+},
+{
+  "type": "node",
+  "id": 4916643515
+},
+{
+  "type": "node",
+  "id": 4916643516
+},
+{
+  "type": "node",
+  "id": 4916643517
+},
+{
+  "type": "node",
+  "id": 4916643518
+},
+{
+  "type": "node",
+  "id": 4916643519
+},
+{
+  "type": "node",
+  "id": 4916643520
+},
+{
+  "type": "node",
+  "id": 4916645021
+},
+{
+  "type": "node",
+  "id": 4916645022
+},
+{
+  "type": "node",
+  "id": 4916645023
+},
+{
+  "type": "node",
+  "id": 4916645024
+},
+{
+  "type": "node",
+  "id": 4916645025
+},
+{
+  "type": "node",
+  "id": 4916645026
+},
+{
+  "type": "node",
+  "id": 4916645027
+},
+{
+  "type": "node",
+  "id": 4916645028
+},
+{
+  "type": "node",
+  "id": 4916645029
+},
+{
+  "type": "node",
+  "id": 4916645030
+},
+{
+  "type": "node",
+  "id": 4916645031
+},
+{
+  "type": "node",
+  "id": 4916645032
+},
+{
+  "type": "node",
+  "id": 4916645033
+},
+{
+  "type": "node",
+  "id": 4916645034
+},
+{
+  "type": "node",
+  "id": 4916645035
+},
+{
+  "type": "node",
+  "id": 4916645036
+},
+{
+  "type": "node",
+  "id": 4916645037
+},
+{
+  "type": "node",
+  "id": 4916645038
+},
+{
+  "type": "node",
+  "id": 4916645039
+},
+{
+  "type": "node",
+  "id": 4916645040
+},
+{
+  "type": "node",
+  "id": 4916645041
+},
+{
+  "type": "node",
+  "id": 4916645042
+},
+{
+  "type": "node",
+  "id": 4916645043
+},
+{
+  "type": "node",
+  "id": 4916645044
+},
+{
+  "type": "node",
+  "id": 4916645045
+},
+{
+  "type": "node",
+  "id": 4916645046
+},
+{
+  "type": "node",
+  "id": 4916645047
+},
+{
+  "type": "node",
+  "id": 4916645048
+},
+{
+  "type": "node",
+  "id": 4916645049
+},
+{
+  "type": "node",
+  "id": 4916645050
+},
+{
+  "type": "node",
+  "id": 4916645051
+},
+{
+  "type": "node",
+  "id": 4916645052
+},
+{
+  "type": "node",
+  "id": 4916645053
+},
+{
+  "type": "node",
+  "id": 4916645054
+},
+{
+  "type": "node",
+  "id": 4916645055
+},
+{
+  "type": "node",
+  "id": 4916645056
+},
+{
+  "type": "node",
+  "id": 4916645057
+},
+{
+  "type": "node",
+  "id": 4916645058
+},
+{
+  "type": "node",
+  "id": 4916645059
+},
+{
+  "type": "node",
+  "id": 4916645091
+},
+{
+  "type": "node",
+  "id": 4916645092
+},
+{
+  "type": "node",
+  "id": 4916645093
+},
+{
+  "type": "node",
+  "id": 4916645094
+},
+{
+  "type": "node",
+  "id": 4916645095
+},
+{
+  "type": "node",
+  "id": 4916645096
+},
+{
+  "type": "node",
+  "id": 4916645097
+},
+{
+  "type": "node",
+  "id": 4916645098
+},
+{
+  "type": "node",
+  "id": 4916645100
+},
+{
+  "type": "node",
+  "id": 5926396562
+},
+{
+  "type": "node",
+  "id": 6063383581
+},
+{
+  "type": "node",
+  "id": 6063405606
+},
+{
+  "type": "node",
+  "id": 6063405616
+},
+{
+  "type": "node",
+  "id": 6063405632
+},
+{
+  "type": "node",
+  "id": 6063405646
+},
+{
+  "type": "node",
+  "id": 6063406039
+},
+{
+  "type": "node",
+  "id": 6063602308
+},
+{
+  "type": "node",
+  "id": 6152126808
+},
+{
+  "type": "node",
+  "id": 6202607777
+},
+{
+  "type": "node",
+  "id": 6204357064
+},
+{
+  "type": "node",
+  "id": 6376286224
+},
+{
+  "type": "node",
+  "id": 6376286225
+},
+{
+  "type": "node",
+  "id": 7247208823
+},
+{
+  "type": "node",
+  "id": 7247208824
+},
+{
+  "type": "node",
+  "id": 7247208825
+},
+{
+  "type": "node",
+  "id": 7247208826
+},
+{
+  "type": "node",
+  "id": 7247208827
+},
+{
+  "type": "node",
+  "id": 7247208828
+},
+{
+  "type": "node",
+  "id": 7247208829
+},
+{
+  "type": "node",
+  "id": 7247208830
+},
+{
+  "type": "node",
+  "id": 7247208831
+},
+{
+  "type": "node",
+  "id": 7247208832
+},
+{
+  "type": "node",
+  "id": 7294933902
+},
+{
+  "type": "node",
+  "id": 8155458447
+},
+{
+  "type": "node",
+  "id": 8155458448
+},
+{
+  "type": "node",
+  "id": 8155458449
+},
+{
+  "type": "node",
+  "id": 8156281579
+},
+{
+  "type": "node",
+  "id": 8156281580
+},
+{
+  "type": "node",
+  "id": 8156281584
+},
+{
+  "type": "node",
+  "id": 8156281585
+},
+{
+  "type": "node",
+  "id": 8156281586
+},
+{
+  "type": "node",
+  "id": 8156281587
+},
+{
+  "type": "node",
+  "id": 8459258522
+},
+{
+  "type": "node",
+  "id": 8459258523
+},
+{
+  "type": "node",
+  "id": 8459258525
+},
+{
+  "type": "node",
+  "id": 8459258528
+},
+{
+  "type": "node",
+  "id": 8459258530
+},
+{
+  "type": "node",
+  "id": 8459258531
+},
+{
+  "type": "node",
+  "id": 8459258533
+},
+{
+  "type": "node",
+  "id": 8459258535
+},
+{
+  "type": "node",
+  "id": 8459258538
+},
+{
+  "type": "node",
+  "id": 9080644145
+},
+{
+  "type": "node",
+  "id": 9164188597
+},
+{
+  "type": "node",
+  "id": 9902328726
+},
+{
+  "type": "node",
+  "id": 11586609211
+},
+{
+  "type": "node",
+  "id": 11646834185
+},
+{
+  "type": "node",
+  "id": 11646834187
+},
+{
+  "type": "node",
+  "id": 11646834188
+},
+{
+  "type": "node",
+  "id": 11646834189
+},
+{
+  "type": "node",
+  "id": 11646834190
+},
+{
+  "type": "node",
+  "id": 11646834191
+},
+{
+  "type": "node",
+  "id": 11646834192
+},
+{
+  "type": "node",
+  "id": 11705291444
+},
+{
+  "type": "node",
+  "id": 11705291445
+},
+{
+  "type": "node",
+  "id": 11705291446
+},
+{
+  "type": "node",
+  "id": 11705291450
+},
+{
+  "type": "node",
+  "id": 11705291451
+},
+{
+  "type": "node",
+  "id": 11705291456
+},
+{
+  "type": "node",
+  "id": 11705291457
+},
+{
+  "type": "node",
+  "id": 11705291458
+},
+{
+  "type": "node",
+  "id": 11705291459
+},
+{
+  "type": "node",
+  "id": 11705291463
+},
+{
+  "type": "node",
+  "id": 11705291466
+},
+{
+  "type": "node",
+  "id": 11705322171
+},
+{
+  "type": "node",
+  "id": 11705322172
+},
+{
+  "type": "node",
+  "id": 11705322176
+},
+{
+  "type": "node",
+  "id": 11705322181
+},
+{
+  "type": "node",
+  "id": 11705322182
+},
+{
+  "type": "node",
+  "id": 11705322183
+},
+{
+  "type": "node",
+  "id": 11705322188
+},
+{
+  "type": "node",
+  "id": 11705322189
+},
+{
+  "type": "node",
+  "id": 11705322190
+},
+{
+  "type": "node",
+  "id": 11705322193
+},
+{
+  "type": "node",
+  "id": 11705322197
+},
+{
+  "type": "node",
+  "id": 11705322202
+},
+{
+  "type": "node",
+  "id": 11705322203
+},
+{
+  "type": "node",
+  "id": 11705322204
+},
+{
+  "type": "node",
+  "id": 11705322206
+},
+{
+  "type": "node",
+  "id": 11705322208
+},
+{
+  "type": "node",
+  "id": 11705322212
+},
+{
+  "type": "node",
+  "id": 11705322214
+},
+{
+  "type": "node",
+  "id": 11705322218
+},
+{
+  "type": "node",
+  "id": 11705322219
+},
+{
+  "type": "node",
+  "id": 11705322220
+},
+{
+  "type": "node",
+  "id": 11705322227
+},
+{
+  "type": "node",
+  "id": 11705322228
+},
+{
+  "type": "node",
+  "id": 11705322229
+},
+{
+  "type": "node",
+  "id": 11705322234
+},
+{
+  "type": "node",
+  "id": 11705322238
+},
+{
+  "type": "node",
+  "id": 11705322239
+},
+{
+  "type": "node",
+  "id": 11705322242
+},
+{
+  "type": "node",
+  "id": 11705322243
+},
+{
+  "type": "node",
+  "id": 11705322244
+},
+{
+  "type": "node",
+  "id": 11705322249
+},
+{
+  "type": "node",
+  "id": 11705322250
+},
+{
+  "type": "node",
+  "id": 11705322251
+},
+{
+  "type": "node",
+  "id": 11705322252
+},
+{
+  "type": "node",
+  "id": 11705322255
+},
+{
+  "type": "node",
+  "id": 11705322258
+},
+{
+  "type": "node",
+  "id": 11705322259
+},
+{
+  "type": "node",
+  "id": 11705322260
+},
+{
+  "type": "node",
+  "id": 11705322261
+},
+{
+  "type": "node",
+  "id": 11705322267
+},
+{
+  "type": "node",
+  "id": 11705322269
+},
+{
+  "type": "node",
+  "id": 11705322270
+},
+{
+  "type": "node",
+  "id": 11705322273
+},
+{
+  "type": "node",
+  "id": 11705322277
+},
+{
+  "type": "node",
+  "id": 11705322278
+},
+{
+  "type": "node",
+  "id": 11705322279
+},
+{
+  "type": "node",
+  "id": 11705322280
+},
+{
+  "type": "node",
+  "id": 11705322281
+},
+{
+  "type": "node",
+  "id": 11705322287
+},
+{
+  "type": "node",
+  "id": 11705322288
+},
+{
+  "type": "node",
+  "id": 11705322289
+},
+{
+  "type": "node",
+  "id": 11705322291
+},
+{
+  "type": "node",
+  "id": 11705322292
+},
+{
+  "type": "node",
+  "id": 11705322293
+},
+{
+  "type": "node",
+  "id": 11705322294
+},
+{
+  "type": "node",
+  "id": 11705322297
+},
+{
+  "type": "node",
+  "id": 11705322298
+},
+{
+  "type": "node",
+  "id": 11705322299
+},
+{
+  "type": "node",
+  "id": 11705322300
+},
+{
+  "type": "node",
+  "id": 11705322301
+},
+{
+  "type": "node",
+  "id": 11705322302
+},
+{
+  "type": "node",
+  "id": 11705322303
+},
+{
+  "type": "node",
+  "id": 11705322305
+},
+{
+  "type": "node",
+  "id": 11705322306
+},
+{
+  "type": "node",
+  "id": 11705322309
+},
+{
+  "type": "node",
+  "id": 11705322310
+},
+{
+  "type": "node",
+  "id": 11705322311
+},
+{
+  "type": "node",
+  "id": 11705322312
+},
+{
+  "type": "node",
+  "id": 11705322314
+},
+{
+  "type": "node",
+  "id": 11705322327
+},
+{
+  "type": "node",
+  "id": 11705322328
+},
+{
+  "type": "node",
+  "id": 11705322329
+},
+{
+  "type": "node",
+  "id": 11705322330
+},
+{
+  "type": "node",
+  "id": 11708865488
+},
+{
+  "type": "node",
+  "id": 11708865489
+},
+{
+  "type": "node",
+  "id": 11708865490
+},
+{
+  "type": "node",
+  "id": 11708865491
+},
+{
+  "type": "node",
+  "id": 11708865492
+},
+{
+  "type": "node",
+  "id": 11708865493
+},
+{
+  "type": "node",
+  "id": 11708865494
+},
+{
+  "type": "node",
+  "id": 11708865495
+},
+{
+  "type": "node",
+  "id": 11708865496
+},
+{
+  "type": "node",
+  "id": 11708865497
+},
+{
+  "type": "node",
+  "id": 11708865498
+},
+{
+  "type": "node",
+  "id": 11708865499
+},
+{
+  "type": "node",
+  "id": 11708865500
+},
+{
+  "type": "node",
+  "id": 11708865501
+},
+{
+  "type": "node",
+  "id": 11708865502
+},
+{
+  "type": "node",
+  "id": 11708865503
+},
+{
+  "type": "node",
+  "id": 11708865504
+},
+{
+  "type": "node",
+  "id": 11708865505
+},
+{
+  "type": "node",
+  "id": 11708865506
+},
+{
+  "type": "node",
+  "id": 11708865507
+},
+{
+  "type": "node",
+  "id": 11708865508
+},
+{
+  "type": "node",
+  "id": 11708865509
+},
+{
+  "type": "node",
+  "id": 11708865510
+},
+{
+  "type": "node",
+  "id": 11708865511
+},
+{
+  "type": "node",
+  "id": 11708865512
+},
+{
+  "type": "node",
+  "id": 11708865513
+},
+{
+  "type": "node",
+  "id": 11708865514
+},
+{
+  "type": "node",
+  "id": 11708865515
+},
+{
+  "type": "node",
+  "id": 12198655391
+},
+{
+  "type": "node",
+  "id": 12762215946
+},
+{
+  "type": "node",
+  "id": 12762215952
+}
+
+  ]
+}
